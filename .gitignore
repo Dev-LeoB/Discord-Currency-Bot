@@ -1,0 +1,12 @@
+.env
+data/
+.venv/
+__pycache__/
+*.pyc
+
+# Local deployment notes and working files
+/.aws/
+/.codex/
+/.agents/
+.env.*
+!.env.example

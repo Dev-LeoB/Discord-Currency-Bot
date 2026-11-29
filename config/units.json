@@ -1,0 +1,148 @@
+{
+  "m": {
+    "category": "length",
+    "factor": "1",
+    "target": "ft",
+    "aliases": [
+      "metro",
+      "metros",
+      "meter",
+      "meters",
+      "metre",
+      "metres",
+      "mt",
+      "mts"
+    ]
+  },
+  "cm": {
+    "category": "length",
+    "factor": ".01",
+    "target": "in",
+    "aliases": [
+      "centímetro",
+      "centímetros",
+      "centimeter",
+      "centimeters",
+      "cms"
+    ]
+  },
+  "km": {
+    "category": "length",
+    "factor": "1000",
+    "target": "mi",
+    "aliases": [
+      "kilómetro",
+      "kilómetros",
+      "kilometer",
+      "kilometers",
+      "kms"
+    ]
+  },
+  "ft": {
+    "category": "length",
+    "factor": ".3048",
+    "target": "m",
+    "aliases": [
+      "pie",
+      "pies",
+      "foot",
+      "feet",
+      "'",
+      "′"
+    ]
+  },
+  "in": {
+    "category": "length",
+    "factor": ".0254",
+    "target": "cm",
+    "aliases": [
+      "pulgada",
+      "pulgadas",
+      "inch",
+      "inches",
+      "\"",
+      "″"
+    ]
+  },
+  "mi": {
+    "category": "length",
+    "factor": "1609.344",
+    "target": "km",
+    "aliases": [
+      "milla",
+      "millas",
+      "mile",
+      "miles"
+    ]
+  },
+  "kg": {
+    "category": "mass",
+    "factor": "1",
+    "target": "lb",
+    "aliases": [
+      "kilo",
+      "kilos",
+      "kilogramo",
+      "kilogramos",
+      "kilogram",
+      "kilograms",
+      "kgs"
+    ]
+  },
+  "g": {
+    "category": "mass",
+    "factor": ".001",
+    "target": "oz",
+    "aliases": [
+      "gramo",
+      "gramos",
+      "gram",
+      "grams",
+      "gr",
+      "grs"
+    ]
+  },
+  "lb": {
+    "category": "mass",
+    "factor": ".45359237",
+    "target": "kg",
+    "aliases": [
+      "lbs",
+      "libra",
+      "libras",
+      "pound",
+      "pounds"
+    ]
+  },
+  "oz": {
+    "category": "mass",
+    "factor": ".028349523125",
+    "target": "g",
+    "aliases": [
+      "onza",
+      "onzas",
+      "ounce",
+      "ounces"
+    ]
+  },
+  "°C": {
+    "category": "temperature",
+    "factor": "1",
+    "target": "°F",
+    "aliases": [
+      "c",
+      "celsius"
+    ]
+  },
+  "°F": {
+    "category": "temperature",
+    "factor": "5",
+    "target": "°C",
+    "aliases": [
+      "f",
+      "fahrenheit"
+    ],
+    "divisor": "9",
+    "offset": "32"
+  }
+}

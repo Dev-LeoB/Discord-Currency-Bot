@@ -1,0 +1,204 @@
+{
+  "Chile": {
+    "Santiago": {
+      "currency": "CLP",
+      "timezone": "America/Santiago"
+    },
+    "Punta Arenas": {
+      "currency": "CLP",
+      "timezone": "America/Punta_Arenas"
+    },
+    "Isla de Pascua": {
+      "currency": "CLP",
+      "timezone": "Pacific/Easter"
+    }
+  },
+  "República Dominicana": {
+    "Santo Domingo": {
+      "currency": "DOP",
+      "timezone": "America/Santo_Domingo"
+    },
+    "Santiago de los Caballeros": {
+      "currency": "DOP",
+      "timezone": "America/Santo_Domingo"
+    }
+  },
+  "USA": {
+    "New York (EST/EDT)": {
+      "currency": "USD",
+      "timezone": "America/New_York"
+    },
+    "Los Angeles (PST/PDT)": {
+      "currency": "USD",
+      "timezone": "America/Los_Angeles"
+    },
+    "Chicago (CST/CDT)": {
+      "currency": "USD",
+      "timezone": "America/Chicago"
+    },
+    "Denver (MST/MDT)": {
+      "currency": "USD",
+      "timezone": "America/Denver"
+    },
+    "Honolulu": {
+      "currency": "USD",
+      "timezone": "Pacific/Honolulu"
+    }
+  },
+  "México": {
+    "Ciudad de México": {
+      "currency": "MXN",
+      "timezone": "America/Mexico_City"
+    },
+    "Guadalajara": {
+      "currency": "MXN",
+      "timezone": "America/Mexico_City"
+    },
+    "Monterrey": {
+      "currency": "MXN",
+      "timezone": "America/Monterrey"
+    },
+    "Tijuana": {
+      "currency": "MXN",
+      "timezone": "America/Tijuana"
+    },
+    "Cancún": {
+      "currency": "MXN",
+      "timezone": "America/Cancun"
+    }
+  },
+  "Perú": {
+    "Lima": {
+      "currency": "PEN",
+      "timezone": "America/Lima"
+    },
+    "Cusco": {
+      "currency": "PEN",
+      "timezone": "America/Lima"
+    },
+    "Arequipa": {
+      "currency": "PEN",
+      "timezone": "America/Lima"
+    }
+  },
+  "Guatemala": {
+    "Ciudad de Guatemala": {
+      "currency": "GTQ",
+      "timezone": "America/Guatemala"
+    },
+    "Quetzaltenango": {
+      "currency": "GTQ",
+      "timezone": "America/Guatemala"
+    }
+  },
+  "Japón": {
+    "Tokio": {
+      "currency": "JPY",
+      "timezone": "Asia/Tokyo"
+    },
+    "Osaka": {
+      "currency": "JPY",
+      "timezone": "Asia/Tokyo"
+    },
+    "Kioto": {
+      "currency": "JPY",
+      "timezone": "Asia/Tokyo"
+    }
+  },
+  "Argentina": {
+    "Buenos Aires": {
+      "currency": "ARS",
+      "timezone": "America/Argentina/Buenos_Aires"
+    }
+  },
+  "Colombia": {
+    "Bogotá": {
+      "currency": "COP",
+      "timezone": "America/Bogota"
+    }
+  },
+  "Brasil": {
+    "São Paulo": {
+      "currency": "BRL",
+      "timezone": "America/Sao_Paulo"
+    }
+  },
+  "España": {
+    "Madrid": {
+      "currency": "EUR",
+      "timezone": "Europe/Madrid"
+    }
+  },
+  "Reino Unido": {
+    "Londres": {
+      "currency": "GBP",
+      "timezone": "Europe/London"
+    }
+  },
+  "Canadá": {
+    "Toronto": {
+      "currency": "CAD",
+      "timezone": "America/Toronto"
+    }
+  },
+  "Uruguay": {
+    "Montevideo": {
+      "currency": "UYU",
+      "timezone": "America/Montevideo"
+    }
+  },
+  "Costa Rica": {
+    "San José": {
+      "currency": "CRC",
+      "timezone": "America/Costa_Rica"
+    }
+  },
+  "Bolivia": {
+    "La Paz": {
+      "currency": "BOB",
+      "timezone": "America/La_Paz"
+    }
+  },
+  "Paraguay": {
+    "Asunción": {
+      "currency": "PYG",
+      "timezone": "America/Asuncion"
+    }
+  },
+  "Honduras": {
+    "Tegucigalpa": {
+      "currency": "HNL",
+      "timezone": "America/Tegucigalpa"
+    }
+  },
+  "Nicaragua": {
+    "Managua": {
+      "currency": "NIO",
+      "timezone": "America/Managua"
+    }
+  },
+  "Venezuela": {
+    "Caracas": {
+      "currency": "VES",
+      "timezone": "America/Caracas"
+    }
+  },
+  "Ecuador": {
+    "Quito": {
+      "currency": "USD",
+      "timezone": "America/Guayaquil"
+    }
+  },
+  "El Salvador": {
+    "San Salvador": {
+      "currency": "USD",
+      "timezone": "America/El_Salvador"
+    }
+  },
+  "Puerto Rico": {
+    "San Juan": {
+      "currency": "USD",
+      "timezone": "America/Puerto_Rico"
+    }
+  }
+}

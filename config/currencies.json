@@ -1,0 +1,340 @@
+{
+  "aliases": {
+    "CLP": [
+      "cpl",
+      "morlaco",
+      "morlacos",
+      "morlakos",
+      "pesos chilenos",
+      "peso chileno",
+      "cl$"
+    ],
+    "USD": [
+      "uds",
+      "dólar",
+      "dólares",
+      "dollar",
+      "dollars",
+      "US$",
+      "dolar",
+      "dolares",
+      "buck",
+      "bucks",
+      "pavo",
+      "pavos",
+      "verde",
+      "verdes",
+      "dollares",
+      "dolars",
+      "dolarres",
+      "doláres",
+      "us dollars",
+      "us dollar",
+      "dólares americanos",
+      "dólares estadounidenses",
+      "dollers",
+      "dlls",
+      "dll"
+    ],
+    "DOP": [
+      "dpo",
+      "chele",
+      "cheles",
+      "cuarto",
+      "cuartos",
+      "pesos dominicanos",
+      "peso dominicano",
+      "rd$"
+    ],
+    "MXN": [
+      "varo",
+      "varos",
+      "lana",
+      "bola",
+      "bolas",
+      "peso mexicano",
+      "pesos mexicanos",
+      "mx$",
+      "m.n."
+    ],
+    "PEN": [
+      "soles",
+      "S/",
+      "sol",
+      "lucrecia",
+      "lucrecias"
+    ],
+    "GTQ": [
+      "quetzales",
+      "quetzal",
+      "vara",
+      "varas",
+      "len"
+    ],
+    "JPY": [
+      "jyp",
+      "yen",
+      "¥",
+      "￥",
+      "yenes"
+    ],
+    "ARS": [
+      "peso argentino",
+      "pesos argentinos",
+      "ar$",
+      "mango",
+      "mangos"
+    ],
+    "COP": [
+      "peso colombiano",
+      "pesos colombianos",
+      "cop$"
+    ],
+    "BRL": [
+      "r$",
+      "real brasileño",
+      "reales brasileños",
+      "reais",
+      "real",
+      "reales"
+    ],
+    "EUR": [
+      "€",
+      "euro",
+      "euros"
+    ],
+    "GBP": [
+      "£",
+      "libra esterlina",
+      "libras esterlinas",
+      "quid"
+    ],
+    "CAD": [
+      "ca$",
+      "dólar canadiense",
+      "dólares canadienses"
+    ],
+    "UYU": [
+      "peso uruguayo",
+      "pesos uruguayos",
+      "$u"
+    ],
+    "CRC": [
+      "₡",
+      "colón costarricense",
+      "colones costarricenses",
+      "colones"
+    ],
+    "BOB": [
+      "boliviano",
+      "bolivianos"
+    ],
+    "PYG": [
+      "₲",
+      "guaraní",
+      "guaraníes"
+    ],
+    "HNL": [
+      "lempira",
+      "lempiras"
+    ],
+    "NIO": [
+      "c$ nica",
+      "córdoba",
+      "córdobas"
+    ],
+    "VES": [
+      "bolívar",
+      "bolívares",
+      "bs."
+    ]
+  },
+  "ambiguous": [
+    "$",
+    "peso",
+    "pesos",
+    "plata",
+    "billete",
+    "billetes",
+    "c$"
+  ],
+  "multipliers": {
+    "k": 1000,
+    "m": 1000000,
+    "mil": 1000,
+    "millón": 1000000,
+    "millon": 1000000,
+    "millones": 1000000
+  },
+  "verbs": [
+    "me costó",
+    "me costo",
+    "costó",
+    "costo",
+    "me salió",
+    "me salio",
+    "salió",
+    "salio",
+    "cuesta",
+    "vale",
+    "valió",
+    "valio",
+    "valéi",
+    "valei",
+    "pagué",
+    "pague",
+    "cobran",
+    "me cobraron",
+    "cobraron",
+    "son",
+    "costs",
+    "cost",
+    "paid",
+    "charged",
+    "costaba",
+    "costaban",
+    "cuestan",
+    "me cuesta",
+    "me cuestan",
+    "me costaron",
+    "costaron",
+    "me salía",
+    "salía",
+    "salían",
+    "me salieron",
+    "salieron",
+    "valen",
+    "valía",
+    "valían",
+    "valieron",
+    "pagamos",
+    "pagaron",
+    "cobró",
+    "cobra",
+    "cobran a",
+    "cobraba",
+    "nos cobraron",
+    "me salió en",
+    "me sale",
+    "sale",
+    "salen",
+    "está en",
+    "están en",
+    "anda por",
+    "andan por",
+    "me salió por",
+    "me salió a",
+    "me pidieron",
+    "piden",
+    "se vende a",
+    "se venden a",
+    "los venden a",
+    "goes for",
+    "go for",
+    "went for",
+    "priced at",
+    "payed",
+    "precio",
+    "price",
+    "gasté",
+    "gastamos",
+    "spend",
+    "spent",
+    "faltan"
+  ],
+  "zero_decimals": [
+    "CLP",
+    "JPY",
+    "PYG"
+  ],
+  "default_target": "USD",
+  "standalone_multipliers": [],
+  "fillers": [
+    "como",
+    "unos",
+    "unas",
+    "casi",
+    "aprox.",
+    "aprox",
+    "aproximadamente",
+    "alrededor de",
+    "de",
+    "a",
+    "about",
+    "around",
+    "roughly",
+    "nearly",
+    "más o menos",
+    "alrededor",
+    "por ahí",
+    "nomás",
+    "por",
+    "en",
+    "a eso de",
+    "algo así como",
+    "al tiro",
+    "approximately",
+    "like",
+    "just under",
+    "just over"
+  ],
+  "regional_multipliers": {
+    "CLP": {
+      "gamba": 100,
+      "gambas": 100,
+      "quina": 500,
+      "quinas": 500,
+      "luca": 1000,
+      "lucas": 1000,
+      "palo": 1000000,
+      "palos": 1000000
+    },
+    "DOP": {
+      "papeleta": 1000,
+      "papeletas": 1000
+    },
+    "MXN": {
+      "tostón": 50,
+      "toston": 50,
+      "tostones": 50,
+      "cien": 100,
+      "gamba": 100,
+      "gambas": 100,
+      "milpa": 1000,
+      "milpas": 1000,
+      "tostónes": 50
+    },
+    "PEN": {
+      "china": "0.50",
+      "chinas": "0.50",
+      "luca": 1,
+      "lucas": 1,
+      "ferro": 10,
+      "ferros": 10,
+      "palo": 1000000,
+      "palos": 1000000
+    },
+    "GTQ": {
+      "choca": "0.25",
+      "chocas": "0.25"
+    },
+    "USD": {
+      "grand": 1000,
+      "palo verde": 1000000,
+      "palos verdes": 1000000,
+      "grands": 1000
+    },
+    "ARS": {
+      "luca": 1000,
+      "lucas": 1000,
+      "palo": 1000000,
+      "palos": 1000000
+    },
+    "COP": {
+      "luca": 1000,
+      "lucas": 1000,
+      "palo": 1000000,
+      "palos": 1000000
+    }
+  }
+}

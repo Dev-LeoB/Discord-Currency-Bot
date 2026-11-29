@@ -1,0 +1,51 @@
+[English](README.md) · [Español](README.es.md)
+
+> [!WARNING]
+> This project was heavily vibe-coded with AI assistance. Deploy with caution and test it in a private Discord server before relying on it.
+
+# Discord Time & Currency Bot
+
+A self-hosted Discord bot that converts currencies, times, and measurements. It supports English and Spanish.
+
+## Deployment
+
+1. Install Git, Docker Engine, and the Docker Compose plugin.
+2. Have a Discord bot token ready and enable **Message Content Intent**.
+3. Install the bot with the `bot` and `applications.commands` scopes. Grant **View Channels**, **Read Message History**, and **Send Messages**. To publish in threads, grant **Send Messages in Threads**.
+4. Copy the repository's HTTPS URL from **Code** on GitHub, replace the example URL, and run the commands below. [GitHub cloning guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+
+   ```bash
+   git clone https://github.com/Dev-LeoB/Discord-Currency-Bot.git discord-time-currency-bot
+   cd discord-time-currency-bot
+   cp .env.example .env
+   ```
+
+5. Set `DISCORD_TOKEN` in `.env`. Keep this file private. Optionally set `DISCORD_GUILD_ID` to register commands in one server during testing. Leave it empty for global registration.
+6. Build and start the bot.
+
+   ```bash
+   docker compose up --build -d
+   docker compose logs -f bot
+   ```
+
+Docker stores profiles, language preferences, and the exchange-rate cache in the `bot-data` volume. The bot runs as a non-root user without manual directory setup on the host. The `config/` directory is mounted read-only in the container.
+
+## Use the bot
+
+| Command | What it does |
+| --- | --- |
+| `/preferences` | Select English or Spanish for replies. |
+| `/profile` | Save your location and decimal separator. |
+| `/currency`, `/time`, `/measure` | Convert a value you enter. |
+| `/read-currency`, `/read-time`, `/read-measure` | Look for values in the last five channel messages. |
+
+To convert a specific message, open its **Apps** menu and choose **Convert Currency**, **Convert Time**, or **Convert Measurement**. Results are private until you select **Publish**. Inferred measurements show the assumed unit and let you swap it.
+
+## Update or stop
+
+```bash
+git pull --ff-only
+docker compose up --build -d
+```
+
+Use `docker compose stop` to stop the bot while keeping its data. `docker compose down -v` deletes the Compose volume and its stored data.

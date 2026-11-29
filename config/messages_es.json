@@ -63,5 +63,9 @@
   "apply": "Aplicar",
   "currencies_updated": "Divisas actualizadas.",
   "assumed_unit": "Unidad de origen asumida: {unit}",
-  "switch_units": "Invertir unidades asumidas"
+  "switch_units": "Invertir unidades asumidas",
+  "time_zone_option": "Zona horaria o desfase UTC, como UTC, -4 o +05:30",
+  "time_zone_or_location": "Elige una zona horaria o un país y una ciudad.",
+  "time_zone_repeated": "Indica la zona horaria de origen una sola vez.",
+  "time_offset_invalid": "Desfase UTC inválido."
 }

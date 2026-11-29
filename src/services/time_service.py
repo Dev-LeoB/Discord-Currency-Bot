@@ -1,17 +1,12 @@
 import re
 from datetime import date, datetime, timedelta, timezone
-from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import dateparser
 
 from ..i18n import EN, UserError
+from .time_zones import parse_zone
 
 
-ZONE_HOURS = {
-    "UTC": 0, "GMT": 0, "EST": -5, "EDT": -4, "CST": -6, "CDT": -5,
-    "MST": -7, "MDT": -6, "PST": -8, "PDT": -7, "AST": -4, "JST": 9,
-    "CET": 1, "CEST": 2,
-}
 DAY_OFFSETS = {
     "hoy": 0, "today": 0, "mañana": 1, "tomorrow": 1, "ayer": -1, "yesterday": -1,
     "pasado mañana": 2, "day after tomorrow": 2, "anteayer": -2, "day before yesterday": -2,
@@ -19,16 +14,10 @@ DAY_OFFSETS = {
 
 
 def resolve(expression, fallback, reference):
-    try:
-        if expression.zone and expression.zone.upper() in ZONE_HOURS:
-            origin = timezone(timedelta(hours=ZONE_HOURS[expression.zone.upper()]))
-        else:
-            name = expression.zone or fallback
-            if not name:
-                raise UserError("time_missing_zone")
-            origin = ZoneInfo(name)
-    except ZoneInfoNotFoundError as exc:
-        raise UserError("time_unknown_zone") from exc
+    name = expression.zone or fallback
+    if not name:
+        raise UserError("time_missing_zone")
+    origin = parse_zone(name)
 
     local_reference = reference.astimezone(origin)
     clock = expression.clock.casefold()
@@ -80,5 +69,5 @@ def resolve(expression, fallback, reference):
 def format_time(expression, origin, target=None, text=EN):
     result = f"{expression.text} ({origin.tzname()}) → <t:{int(origin.timestamp())}:t> ({text('time_local')})"
     if target:
-        result += f" · {origin.astimezone(ZoneInfo(target)):%Y-%m-%d %H:%M %Z}"
+        result += f" · {origin.astimezone(parse_zone(target)):%Y-%m-%d %H:%M %Z}"
     return result

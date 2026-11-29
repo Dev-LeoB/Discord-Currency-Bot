@@ -1,6 +1,8 @@
 import re
 from dataclasses import dataclass
+
 from ..i18n import UserError
+from ..services.time_zones import ZONE
 
 
 @dataclass(frozen=True)
@@ -14,7 +16,6 @@ class TimeExpression:
 
 DAY = r"pasado mañana|day after tomorrow|anteayer|day before yesterday|hoy|mañana|ayer|today|tomorrow|yesterday|[0-9]{4}-[0-9]{2}-[0-9]{2}"
 MERIDIEM = r"[ap]\.?\s*m\.?|(?:de|por|en) la (?:mañana|tarde|noche)|de (?:la )?madrugada"
-ZONE = r"(?i:UTC|GMT|[ECMP][SD]T|AST|JST|CET|CEST)|[A-Za-z_]+(?:/[A-Za-z_+-]+)+"
 APPROX = r"tipo|about|around"
 NAMED = {"mediodía": "12:00", "mediodia": "12:00", "noon": "12:00", "midnight": "00:00", "medianoche": "00:00"}
 PATTERN = re.compile(

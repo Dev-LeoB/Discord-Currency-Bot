@@ -63,5 +63,9 @@
   "apply": "Apply",
   "currencies_updated": "Currencies updated.",
   "assumed_unit": "Assumed source unit: {unit}",
-  "switch_units": "Swap assumed units"
+  "switch_units": "Swap assumed units",
+  "time_zone_option": "Time zone or UTC offset, such as UTC, -4, or +05:30",
+  "time_zone_or_location": "Use either a time zone or a country and city.",
+  "time_zone_repeated": "Specify the source time zone once.",
+  "time_offset_invalid": "Invalid UTC offset."
 }

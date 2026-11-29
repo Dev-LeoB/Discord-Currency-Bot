@@ -20,7 +20,7 @@ class LocationCommands(commands.Cog):
         self.bot = bot
 
     async def countries(self, interaction: discord.Interaction, current: str):
-        return choices(self.bot.locations, current)
+        return choices(sorted(self.bot.locations, key=normalize), current)
 
     async def cities(self, interaction: discord.Interaction, current: str):
         return choices(self.bot.locations.get(getattr(interaction.namespace, "country", ""), {}), current)

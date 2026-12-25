@@ -119,10 +119,8 @@ class ResultView(discord.ui.View):
             await interaction.response.send_message(self.text("publish_started"), ephemeral=True)
             return
         await interaction.response.defer()
-        await interaction.followup.send(
-            self.text("currency_options"),
-            view=CurrencyOptions(self, interaction), ephemeral=True,
-        )
+        picker = CurrencyOptions(self, interaction)
+        await interaction.followup.send(picker.summary(), view=picker, ephemeral=True)
 
     @discord.ui.button(label=EN("switch_units"), emoji="📏")
     async def swap_units(self, interaction, button):
@@ -156,41 +154,99 @@ class ResultView(discord.ui.View):
 
 
 class CurrencyOptions(discord.ui.View):
+    # One source slot is reserved for automatic detection.
+    PAGE_SIZE = 24
+
     def __init__(self, result, original):
         super().__init__(timeout=600)
         self.result = result
+        self.original = original
         self.text = result.text
         self.apply.label = self.text("apply")
-        self.original = original
         self.changes = {}
-        source_options = [discord.SelectOption(label=self.text("detect_auto"), value="auto")]
-        source_options.extend(discord.SelectOption(label=code) for code in result.currencies)
-        target_options = [discord.SelectOption(label=code) for code in result.currencies]
-        self.add_options("source", self.text("source_picker"), source_options, result.source or "auto")
-        self.add_options("target", self.text("target_picker"), target_options, result.target)
-
-    def add_options(self, field, placeholder, options, current):
-        for offset in range(0, len(options), 25):
-            group = options[offset:offset + 25]
-            for option in group:
-                option.default = option.value == current
-            menu = discord.ui.Select(placeholder=placeholder, options=group)
-
-            async def choose(interaction, selector=menu):
-                value = selector.values[0]
-                self.changes[field] = None if value == "auto" else value
-                await interaction.response.defer()
-
-            menu.callback = choose
-            self.add_item(menu)
+        self.codes = sorted(result.currencies)
+        self.last_page = (len(self.codes) - 1) // self.PAGE_SIZE
+        self.pages = {}
+        self.lock = asyncio.Lock()
+        for field in ("source", "target"):
+            current = getattr(result, field)
+            self.pages[field] = self.codes.index(current) // self.PAGE_SIZE if current in self.codes else 0
+            self.render_field(field)
 
     async def interaction_check(self, interaction):
         return interaction.user.id == self.result.owner
 
+    def summary(self):
+        source = self.changes.get("source", self.result.source) or self.text("detect_auto")
+        target = self.changes.get("target", self.result.target)
+        return self.text("currency_options") + f"\n{source} → {target}"
+
+    def render_field(self, field):
+        if field == "source":
+            selector, previous, next_button = self.source, self.source_previous, self.source_next
+        else:
+            selector, previous, next_button = self.target, self.target_previous, self.target_next
+
+        page = self.pages[field]
+        start = page * self.PAGE_SIZE
+        group = self.codes[start:start + self.PAGE_SIZE]
+        current = self.changes.get(field, getattr(self.result, field))
+        options = [discord.SelectOption(label=code, default=code == current) for code in group]
+        if field == "source":
+            options.insert(0, discord.SelectOption(
+                label=self.text("detect_auto"), value="auto", default=current is None,
+            ))
+        selector.options = options
+        label = self.text(field + "_picker")
+        selector.placeholder = f"{label} · {group[0]} – {group[-1]}"
+        previous.label = f"{label} · {page + 1}/{self.last_page + 1}"
+        previous.disabled = page == 0
+        next_button.disabled = page == self.last_page
+
+    async def update_field(self, interaction, field, step=0):
+        async with self.lock:
+            if self.is_finished():
+                await interaction.response.send_message(self.text("conversion_closed"), ephemeral=True)
+                return
+            if step:
+                self.pages[field] = min(self.last_page, max(0, self.pages[field] + step))
+            else:
+                value = interaction.data["values"][0]
+                self.changes[field] = None if value == "auto" else value
+            self.render_field(field)
+            await interaction.response.edit_message(content=self.summary(), view=self)
+
+    @discord.ui.select(row=0)
+    async def source(self, interaction, selector):
+        await self.update_field(interaction, "source")
+
+    @discord.ui.button(emoji="◀️", row=1)
+    async def source_previous(self, interaction, button):
+        await self.update_field(interaction, "source", -1)
+
+    @discord.ui.button(emoji="▶️", row=1)
+    async def source_next(self, interaction, button):
+        await self.update_field(interaction, "source", 1)
+
+    @discord.ui.select(row=2)
+    async def target(self, interaction, selector):
+        await self.update_field(interaction, "target")
+
+    @discord.ui.button(emoji="◀️", row=3)
+    async def target_previous(self, interaction, button):
+        await self.update_field(interaction, "target", -1)
+
+    @discord.ui.button(emoji="▶️", row=3)
+    async def target_next(self, interaction, button):
+        await self.update_field(interaction, "target", 1)
+
     @discord.ui.button(label=EN("apply"), style=discord.ButtonStyle.primary, row=4)
     async def apply(self, interaction, button):
         await interaction.response.defer()
-        applied = await self.result.recalculate(interaction, self.changes.copy(), self.original)
-        message = self.text("currencies_updated") if applied else self.text("conversion_closed")
-        await interaction.edit_original_response(content=message, view=None)
-        self.stop()
+        async with self.lock:
+            if self.is_finished():
+                return
+            applied = await self.result.recalculate(interaction, self.changes.copy(), self.original)
+            message = self.text("currencies_updated") if applied else self.text("conversion_closed")
+            await interaction.edit_original_response(content=message, view=None)
+            self.stop()

@@ -10,10 +10,16 @@ WORDS = re.compile(r"\w+")
 
 
 def normalize(text):
-    return "".join(
-        char for char in unicodedata.normalize("NFD", text.casefold())
-        if not unicodedata.combining(char)
-    )
+    # Fold accents on Latin letters while retaining vowel marks in other scripts.
+    result = []
+    latin = False
+    for char in unicodedata.normalize("NFD", text.casefold()):
+        if not unicodedata.combining(char):
+            latin = "LATIN" in unicodedata.name(char, "")
+        elif latin:
+            continue
+        result.append(char)
+    return unicodedata.normalize("NFC", "".join(result))
 
 
 def candidates(text):

@@ -3,7 +3,8 @@ from discord import app_commands
 from discord.ext import commands
 
 from ..database import Profile
-from ..i18n import EN, Text, UserError
+from ..config_loader import read_config
+from ..i18n import EN, LANGUAGES, Text, UserError
 from ..parsers.context import normalize
 
 
@@ -15,12 +16,22 @@ def choices(values, query):
     ][:25]
 
 
+REGIONS = read_config("regions")
+
+
 class LocationCommands(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
 
     async def countries(self, interaction: discord.Interaction, current: str):
-        return choices(sorted(self.bot.locations, key=normalize), current)
+        query = normalize(current)
+        countries = sorted(self.bot.locations, key=normalize)
+        countries.sort(key=lambda country: REGIONS.get(country) != current.upper())
+        return [
+            app_commands.Choice(name=country, value=country)
+            for country in countries
+            if query in normalize(country) or REGIONS.get(country) == current.upper()
+        ][:25]
 
     async def cities(self, interaction: discord.Interaction, current: str):
         return choices(self.bot.locations.get(getattr(interaction.namespace, "country", ""), {}), current)
@@ -57,8 +68,7 @@ class ProfileCog(LocationCommands):
 
     @app_commands.command(name="preferences", description=EN("preferences_desc"))
     @app_commands.choices(language=[
-        app_commands.Choice(name=EN("language_en"), value="en"),
-        app_commands.Choice(name=EN("language_es"), value="es"),
+        app_commands.Choice(name=name, value=code) for code, name in LANGUAGES.items()
     ])
     async def preferences(self, interaction: discord.Interaction, language: str):
         await interaction.response.defer(ephemeral=True)

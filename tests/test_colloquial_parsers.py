@@ -134,3 +134,23 @@ class BidirectionalParserTests(TestCase):
         error = UserError("time_invalid")
         self.assertEqual(error.localize(Text()), "Invalid time.")
         self.assertEqual(error.localize(Text("es")), "Hora inválida.")
+
+
+class TimeZoneTests(TestCase):
+    def test_fixed_offsets_and_iana_zones(self):
+        from datetime import timedelta
+        from src.services.time_zones import parse_zone
+
+        self.assertEqual(parse_zone("UTC").utcoffset(None), timedelta())
+        self.assertEqual(parse_zone("-4").utcoffset(None), timedelta(hours=-4))
+        self.assertEqual(parse_zone("UTC+05:30").utcoffset(None), timedelta(hours=5, minutes=30))
+        self.assertEqual(parse_zone("America/Argentina/Buenos_Aires").key, "America/Argentina/Buenos_Aires")
+        with self.assertRaises(UserError):
+            parse_zone("-24")
+        with self.assertRaises(UserError):
+            parse_zone("+05:60")
+
+    def test_input_with_explicit_offsets(self):
+        self.assertEqual(parse_input("14:00 -4").zone, "-4")
+        self.assertEqual(parse_input("14:00 UTC+05:30").zone, "UTC+05:30")
+        self.assertEqual(parse_input("14:00 UTC").zone, "UTC")

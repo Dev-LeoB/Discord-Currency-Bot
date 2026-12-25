@@ -39,6 +39,8 @@ Docker guarda los perfiles, las preferencias de idioma y la caché de tasas en e
 | `/currency`, `/time`, `/measure` | Convierte un valor introducido manualmente. |
 | `/read-currency`, `/read-time`, `/read-measure` | Busca valores en los últimos cinco mensajes del canal. |
 
+En `/time` puedes indicar un país y una ciudad, una zona como `UTC` o `-4`, o incluirla en la hora, como `14:00 UTC`. Si omites la zona de origen, el bot usa tu perfil.
+
 Para convertir un mensaje específico, abre su menú **Apps** y elige **Convert Currency**, **Convert Time** o **Convert Measurement**. Los resultados son privados hasta que eliges **Publicar**. Si el bot deduce la unidad de una medida, muestra cuál asumió y permite invertirla.
 
 ## Actualizar o detener

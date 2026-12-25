@@ -5,6 +5,8 @@ __pycache__/
 *.pyc
 
 # Local deployment notes and working files
+/LOCAL_NOTES.md
+/especificaci_n_t_cnica_y_prompt_del_bot.md
 /.aws/
 /.codex/
 /.agents/

@@ -39,6 +39,8 @@ Docker stores profiles, language preferences, and the exchange-rate cache in the
 | `/currency`, `/time`, `/measure` | Convert a value you enter. |
 | `/read-currency`, `/read-time`, `/read-measure` | Look for values in the last five channel messages. |
 
+For `/time`, you can provide a country and city, a zone such as `UTC` or `-4`, or include the zone in the time itself, such as `14:00 UTC`. When you omit the source zone, the bot uses your profile.
+
 To convert a specific message, open its **Apps** menu and choose **Convert Currency**, **Convert Time**, or **Convert Measurement**. Results are private until you select **Publish**. Inferred measurements show the assumed unit and let you swap it.
 
 ## Update or stop

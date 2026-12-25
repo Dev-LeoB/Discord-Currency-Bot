@@ -127,13 +127,51 @@ class BotIntegrationTests(IsolatedAsyncioTestCase):
                 codes = tuple(bot.currency_config["aliases"])
                 result = ResultView(1, ["12"], lambda *_: (["12"], True), codes, target="EUR", text=Text("ja"))
                 picker = CurrencyOptions(result, None)
-                seen = set()
-                for page in range((len(codes) + 23) // 24):
-                    picker.page = page
-                    picker.show_page()
-                    self.assertLessEqual(len(picker.to_components()), 5)
-                    for item in picker.children:
-                        if isinstance(item, discord.ui.Select):
-                            self.assertLessEqual(len(item.options), 25)
-                            seen.update(option.value for option in item.options if option.value != "auto")
-                self.assertEqual(seen, set(codes))
+                for field in ("source", "target"):
+                    seen = set()
+                    for page in range(picker.last_page + 1):
+                        picker.pages[field] = page
+                        picker.render_field(field)
+                        self.assertLessEqual(len(picker.to_components()), 5)
+                        selector = getattr(picker, field)
+                        self.assertLessEqual(len(selector.options), 25)
+                        seen.update(option.value for option in selector.options if option.value != "auto")
+                    self.assertEqual(seen, set(codes))
+
+    async def test_independent_paging_and_apply(self):
+        codes = tuple(load_config()[0]["aliases"])
+        result = ResultView(
+            1, ["12"], lambda source, target: ([f"{source} → {target}"], True),
+            codes, target="AED", text=Text("es"),
+        )
+        original = AsyncMock()
+        picker = CurrencyOptions(result, original)
+        interaction = SimpleNamespace(response=AsyncMock(), edit_original_response=AsyncMock(), data={})
+
+        async def choose(selector, code):
+            self.assertIn(code, [option.value for option in selector.options])
+            interaction.data = {"values": [code]}
+            await selector.callback(interaction)
+
+        await choose(picker.source, "ARS")
+        await choose(picker.target, "AUD")
+        self.assertIn("ARS → AUD", picker.summary())
+        while not picker.target_next.disabled:
+            await picker.target_next.callback(interaction)
+        self.assertEqual(picker.pages["source"], 0)
+        await choose(picker.target, "ZAR")
+        await picker.source_next.callback(interaction)
+        self.assertEqual(picker.pages["target"], picker.last_page)
+        await picker.source_previous.callback(interaction)
+        self.assertEqual([o.value for o in picker.source.options if o.default], ["ARS"])
+        self.assertIn("ARS → ZAR", picker.summary())
+        await picker.apply.callback(interaction)
+        self.assertEqual(result.lines, ["ARS → ZAR"])
+        original.edit_original_response.assert_awaited_once()
+
+        reopened = CurrencyOptions(result, original)
+        self.assertEqual(reopened.pages, {"source": 0, "target": reopened.last_page})
+        await choose(reopened.source, "auto")
+        await reopened.apply.callback(interaction)
+        self.assertIsNone(result.source)
+        self.assertEqual(result.target, "ZAR")

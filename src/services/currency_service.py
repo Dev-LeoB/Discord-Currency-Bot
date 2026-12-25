@@ -34,7 +34,8 @@ class CurrencyService:
         try:
             cache = json.loads(path.read_text(encoding="utf-8"))
             self.rates = self.validate(cache["rates"])
-            self.timestamp = float(cache["timestamp"])
+            if self.codes <= self.rates.keys() or set(cache.get("codes", [])) == self.codes:
+                self.timestamp = float(cache["timestamp"])
         except (OSError, ValueError, KeyError, TypeError, InvalidOperation):
             pass
 
@@ -49,7 +50,7 @@ class CurrencyService:
         async with self.lock:
             now = time.time()
             if self.rates and (
-                now < self.retry_at or (self.codes <= self.rates.keys() and now - self.timestamp < TTL)
+                now < self.retry_at or now - self.timestamp < TTL
             ):
                 return self.rates
             for url in URLS:
@@ -62,8 +63,6 @@ class CurrencyService:
                     LOG.warning("No se pudieron obtener tasas de %s", url)
                     continue
                 self.rates, self.timestamp = rates, time.time()
-                if not self.codes <= rates.keys():
-                    self.retry_at = self.timestamp + 60
                 try:
                     await asyncio.to_thread(self.save_cache, rates, self.timestamp)
                 except OSError:
@@ -77,7 +76,11 @@ class CurrencyService:
     def save_cache(self, rates, timestamp):
         temporary = self.path.with_suffix(".tmp")
         temporary.write_text(
-            json.dumps({"timestamp": timestamp, "rates": {code: str(rate) for code, rate in rates.items()}}),
+            json.dumps({
+                "timestamp": timestamp,
+                "codes": sorted(self.codes),
+                "rates": {code: str(rate) for code, rate in rates.items()},
+            }),
             encoding="utf-8",
         )
         os.replace(temporary, self.path)

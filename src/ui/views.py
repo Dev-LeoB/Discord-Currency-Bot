@@ -163,31 +163,62 @@ class CurrencyOptions(discord.ui.View):
         self.apply.label = self.text("apply")
         self.original = original
         self.changes = {}
-        source_options = [discord.SelectOption(label=self.text("detect_auto"), value="auto")]
-        source_options.extend(discord.SelectOption(label=code) for code in result.currencies)
-        target_options = [discord.SelectOption(label=code) for code in result.currencies]
-        self.add_options("source", self.text("source_picker"), source_options, result.source or "auto")
-        self.add_options("target", self.text("target_picker"), target_options, result.target)
+        self.page = 0
+        self.show_page()
 
-    def add_options(self, field, placeholder, options, current):
-        for offset in range(0, len(options), 25):
-            group = options[offset:offset + 25]
-            for option in group:
-                option.default = option.value == current
-            menu = discord.ui.Select(placeholder=placeholder, options=group)
+    def show_page(self):
+        for item in list(self.children):
+            if isinstance(item, discord.ui.Select):
+                self.remove_item(item)
+        codes = self.result.currencies
+        start = self.page * 24
+        group = codes[start:start + 24]
+        self.previous.disabled = start == 0
+        self.next_page.disabled = start + 24 >= len(codes)
+        self.add_options("source", group, self.result.source, 0)
+        self.add_options("target", group, self.result.target, 1)
 
-            async def choose(interaction, selector=menu):
-                value = selector.values[0]
-                self.changes[field] = None if value == "auto" else value
-                await interaction.response.defer()
+    def add_options(self, field, codes, initial, row):
+        current = self.changes.get(field, initial)
+        options = [discord.SelectOption(label=code, default=code == current) for code in codes]
+        if field == "source":
+            options.insert(0, discord.SelectOption(
+                label=self.text("detect_auto"), value="auto", default=current is None,
+            ))
+        label = self.text(field + "_picker")
+        selector = discord.ui.Select(
+            placeholder=f"{label} · {codes[0]} – {codes[-1]}", options=options, row=row,
+        )
 
-            menu.callback = choose
-            self.add_item(menu)
+        async def choose(interaction):
+            value = selector.values[0]
+            self.changes[field] = None if value == "auto" else value
+            await self.refresh(interaction)
+
+        selector.callback = choose
+        self.add_item(selector)
+
+    async def refresh(self, interaction):
+        self.show_page()
+        source = self.changes.get("source", self.result.source) or self.text("detect_auto")
+        target = self.changes.get("target", self.result.target)
+        content = self.text("currency_options") + f"\n{source} → {target}"
+        await interaction.response.edit_message(content=content, view=self)
+
+    @discord.ui.button(emoji="◀️", row=2)
+    async def previous(self, interaction, button):
+        self.page = max(0, self.page - 1)
+        await self.refresh(interaction)
+
+    @discord.ui.button(emoji="▶️", row=2)
+    async def next_page(self, interaction, button):
+        self.page = min((len(self.result.currencies) - 1) // 24, self.page + 1)
+        await self.refresh(interaction)
 
     async def interaction_check(self, interaction):
         return interaction.user.id == self.result.owner
 
-    @discord.ui.button(label=EN("apply"), style=discord.ButtonStyle.primary, row=4)
+    @discord.ui.button(label=EN("apply"), style=discord.ButtonStyle.primary, row=2)
     async def apply(self, interaction, button):
         await interaction.response.defer()
         applied = await self.result.recalculate(interaction, self.changes.copy(), self.original)

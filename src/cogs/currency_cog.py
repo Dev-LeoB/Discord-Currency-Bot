@@ -1,12 +1,14 @@
+from decimal import Decimal
+
 import discord
 from discord import app_commands
 from discord.ext import commands
 
 from ..i18n import EN, UserError
+from ..parsers.context import normalize
 from ..parsers.currency_parser import Money
 from ..ui.views import ResultView
 from .context_menus import read_recent
-from .profile_cog import choices
 
 
 class CurrencyCog(commands.Cog):
@@ -14,10 +16,22 @@ class CurrencyCog(commands.Cog):
         self.bot = bot
 
     async def codes(self, interaction: discord.Interaction, current: str):
-        return choices(self.bot.currency_config["aliases"], current)
+        query = normalize(current.strip())
+        config = self.bot.currency_config
+        exact = self.bot.currency_parser.words.names.get(query)
+        matches = []
+        for code, aliases in config["aliases"].items():
+            label = config["labels"].get(code, code)
+            if code == exact or any(query in normalize(term) for term in (code, label, *aliases)):
+                matches.append(app_commands.Choice(name=f"{code} · {label}", value=code))
+        matches.sort(key=lambda choice: choice.value.lower() != query and choice.value != exact)
+        return matches[:25]
 
     def amount(self, value, code):
-        digits = 0 if code in self.bot.currency_config["zero_decimals"] else 2
+        config = self.bot.currency_config
+        digits = 0 if code in config["zero_decimals"] else config["precision"].get(code, 2)
+        if value and abs(value) < Decimal(1).scaleb(-digits):
+            return f"{value:.4g}"
         return f"{value:,.{digits}f}" if digits else f"{value:,.0f}"
 
     async def respond(self, interaction, amounts, target, text):

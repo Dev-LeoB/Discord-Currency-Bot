@@ -5,14 +5,14 @@
 
 # Discord Time & Currency Bot
 
-A self-hosted Discord bot that converts currencies, times, and measurements. It supports English and Spanish.
+A self-hosted Discord bot that converts currencies, times, and measurements. It supports 153 currencies and replies in 12 languages.
 
 ## Deployment
 
 1. Install Git, Docker Engine, and the Docker Compose plugin.
 2. Have a Discord bot token ready and enable **Message Content Intent**.
 3. Install the bot with the `bot` and `applications.commands` scopes. Grant **View Channels**, **Read Message History**, and **Send Messages**. To publish in threads, grant **Send Messages in Threads**.
-4. Copy the repository's HTTPS URL from **Code** on GitHub, replace the example URL, and run the commands below. [GitHub cloning guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+4. Clone the repository and prepare the environment file. [GitHub cloning guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
    ```bash
    git clone https://github.com/Dev-LeoB/Discord-Currency-Bot.git discord-time-currency-bot
@@ -34,7 +34,7 @@ Docker stores profiles, language preferences, and the exchange-rate cache in the
 
 | Command | What it does |
 | --- | --- |
-| `/preferences` | Select English or Spanish for replies. |
+| `/preferences` | Choose your reply language. |
 | `/profile` | Save your location and decimal separator. |
 | `/currency`, `/time`, `/measure` | Convert a value you enter. |
 | `/read-currency`, `/read-time`, `/read-measure` | Look for values in the last five channel messages. |
@@ -42,6 +42,10 @@ Docker stores profiles, language preferences, and the exchange-rate cache in the
 For `/time`, you can provide a country and city, a zone such as `UTC` or `-4`, or include the zone in the time itself, such as `14:00 UTC`. When you omit the source zone, the bot uses your profile.
 
 To convert a specific message, open its **Apps** menu and choose **Convert Currency**, **Convert Time**, or **Convert Measurement**. Results are private until you select **Publish**. Inferred measurements show the assumed unit and let you swap it.
+
+Commands use English names. Search countries by two-letter code and currencies by ISO code or name. Currency names come from [Unicode CLDR](https://cldr.unicode.org/), supplemented by slang in `config/currencies.json`. Rate availability depends on the provider. [Data license](config/LICENSE.unicode)
+
+The bot also reads visible text in Discord link previews. If an X post only shows an image or a link without a preview, paste the price into the message. The bot never opens links or downloads files.
 
 ## Update or stop
 

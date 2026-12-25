@@ -52,4 +52,6 @@ def load_config(directory=Path("config")):
             or not all(value.is_finite() and value > 0 for value in (factor, divisor))
         ):
             raise ValueError(f"Configuración de unidad inválida: {code}")
+    currencies["names"] = read_config("currency_names", directory)
+    currencies["labels"] = read_config("currency_labels", directory)
     return currencies, locations, units

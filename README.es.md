@@ -1,11 +1,11 @@
-[English](README.md) · [Español](README.es.md)
+[English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Català](README.ca.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 > [!WARNING]
 > Este proyecto se desarrolló en gran medida mediante *vibe coding* con IA. Despliégalo con cautela y pruébalo en un servidor privado de Discord antes de depender de él.
 
 # Bot de Discord para divisas, horas y medidas
 
-Bot autohospedado de Discord para convertir divisas, horas y medidas. Admite 153 divisas y ofrece respuestas en 12 idiomas.
+Bot autohospedado de Discord para convertir divisas, horas y medidas. Admite 153 divisas y ofrece respuestas en 18 idiomas.
 
 ## Despliegue
 
@@ -42,6 +42,8 @@ Docker guarda los perfiles, las preferencias de idioma y la caché de tasas en e
 En `/time` puedes indicar un país y una ciudad, una zona como `UTC` o `-4`, o incluirla en la hora, como `14:00 UTC`. Si omites la zona de origen, el bot usa tu perfil.
 
 Para convertir un mensaje específico, abre su menú **Apps** y elige **Convert Currency**, **Convert Time** o **Convert Measurement**. Los resultados son privados hasta que eliges **Publicar**. Si el bot deduce la unidad de una medida, muestra cuál asumió y permite invertirla.
+
+En **Cambiar divisas**, usa las flechas debajo de cada lista para recorrer el origen y el destino por separado. Revisa el par de divisas y pulsa **Aplicar**.
 
 Los comandos se escriben en inglés. Puedes buscar un país por su código de dos letras y una divisa por su código ISO o nombre. Los nombres de divisas provienen de [Unicode CLDR](https://cldr.unicode.org/) y se complementan con modismos en `config/currencies.json`. Las tasas disponibles dependen del proveedor. [Licencia de los datos](config/LICENSE.unicode)
 

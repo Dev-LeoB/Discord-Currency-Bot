@@ -1,11 +1,11 @@
-[English](README.md) · [Español](README.es.md)
+[English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Català](README.ca.md) · [Română](README.ro.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 > [!WARNING]
 > This project was heavily vibe-coded with AI assistance. Deploy with caution and test it in a private Discord server before relying on it.
 
 # Discord Time & Currency Bot
 
-A self-hosted Discord bot that converts currencies, times, and measurements. It supports 153 currencies and replies in 12 languages.
+A self-hosted Discord bot that converts currencies, times, and measurements. It supports 153 currencies and replies in 18 languages.
 
 ## Deployment
 
@@ -42,6 +42,8 @@ Docker stores profiles, language preferences, and the exchange-rate cache in the
 For `/time`, you can provide a country and city, a zone such as `UTC` or `-4`, or include the zone in the time itself, such as `14:00 UTC`. When you omit the source zone, the bot uses your profile.
 
 To convert a specific message, open its **Apps** menu and choose **Convert Currency**, **Convert Time**, or **Convert Measurement**. Results are private until you select **Publish**. Inferred measurements show the assumed unit and let you swap it.
+
+In **Change currencies**, use the arrows below each list to browse the source and destination independently. Check the currency pair and select **Apply**.
 
 Commands use English names. Search countries by two-letter code and currencies by ISO code or name. Currency names come from [Unicode CLDR](https://cldr.unicode.org/), supplemented by slang in `config/currencies.json`. Rate availability depends on the provider. [Data license](config/LICENSE.unicode)
 

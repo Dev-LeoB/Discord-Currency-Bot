@@ -1,7 +1,8 @@
 from .config_loader import read_config
 
 
-MESSAGES = {language: read_config(f"messages_{language}") for language in ("en", "es")}
+LANGUAGES = read_config("languages")
+MESSAGES = {language: read_config(f"messages_{language}") for language in LANGUAGES}
 
 
 class Text:
@@ -9,7 +10,7 @@ class Text:
         self.messages = MESSAGES.get(language, MESSAGES["en"])
 
     def __call__(self, key, **values):
-        return self.messages[key].format(**values)
+        return self.messages.get(key, MESSAGES["en"][key]).format(**values)
 
 
 class UserError(ValueError):

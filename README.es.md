@@ -5,14 +5,14 @@
 
 # Bot de Discord para divisas, horas y medidas
 
-Bot autohospedado de Discord para convertir divisas, horas y medidas. Admite inglés y español.
+Bot autohospedado de Discord para convertir divisas, horas y medidas. Admite 153 divisas y ofrece respuestas en 12 idiomas.
 
 ## Despliegue
 
 1. Instala Git, Docker Engine y el complemento Docker Compose.
 2. Ten a mano el token del bot y habilita **Message Content Intent**.
 3. Instala el bot con los ámbitos `bot` y `applications.commands`. Otorga **View Channels**, **Read Message History** y **Send Messages**. Para publicar en hilos, otorga **Send Messages in Threads**.
-4. Copia la URL HTTPS del repositorio desde **Code** en GitHub, sustituye la URL de ejemplo y ejecuta estos comandos. [Guía de GitHub para clonar repositorios](https://docs.github.com/es/repositories/creating-and-managing-repositories/cloning-a-repository)
+4. Clona el repositorio y prepara el archivo de configuración. [Guía de GitHub para clonar repositorios](https://docs.github.com/es/repositories/creating-and-managing-repositories/cloning-a-repository)
 
    ```bash
    git clone https://github.com/Dev-LeoB/Discord-Currency-Bot.git discord-time-currency-bot
@@ -34,7 +34,7 @@ Docker guarda los perfiles, las preferencias de idioma y la caché de tasas en e
 
 | Comando | Qué hace |
 | --- | --- |
-| `/preferences` | Elige inglés o español para las respuestas. |
+| `/preferences` | Elige el idioma de las respuestas. |
 | `/profile` | Guarda tu ubicación y separador decimal. |
 | `/currency`, `/time`, `/measure` | Convierte un valor introducido manualmente. |
 | `/read-currency`, `/read-time`, `/read-measure` | Busca valores en los últimos cinco mensajes del canal. |
@@ -42,6 +42,10 @@ Docker guarda los perfiles, las preferencias de idioma y la caché de tasas en e
 En `/time` puedes indicar un país y una ciudad, una zona como `UTC` o `-4`, o incluirla en la hora, como `14:00 UTC`. Si omites la zona de origen, el bot usa tu perfil.
 
 Para convertir un mensaje específico, abre su menú **Apps** y elige **Convert Currency**, **Convert Time** o **Convert Measurement**. Los resultados son privados hasta que eliges **Publicar**. Si el bot deduce la unidad de una medida, muestra cuál asumió y permite invertirla.
+
+Los comandos se escriben en inglés. Puedes buscar un país por su código de dos letras y una divisa por su código ISO o nombre. Los nombres de divisas provienen de [Unicode CLDR](https://cldr.unicode.org/) y se complementan con modismos en `config/currencies.json`. Las tasas disponibles dependen del proveedor. [Licencia de los datos](config/LICENSE.unicode)
+
+El bot también lee el texto visible en las vistas previas que entrega Discord. Si una publicación de X solo muestra una imagen o un enlace sin vista previa, copia el precio al mensaje. El bot no abre enlaces ni descarga archivos.
 
 ## Actualizar o detener
 

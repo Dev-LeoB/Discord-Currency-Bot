@@ -2,6 +2,7 @@ import discord
 from discord import app_commands
 
 from ..i18n import EN, UserError
+from ..parsers.message_text import message_fragments
 from ..parsers.time_parser import extract
 from ..services.time_service import format_time, resolve
 from ..ui.views import ResultView
@@ -25,8 +26,10 @@ async def read_recent(bot, interaction, domain):
 async def process_message(bot, interaction, message, domain, text):
     profile = await bot.db.get(message.author.id)
     decimal = profile.decimal_separator if profile else "."
+    fragments = message_fragments(message)
     if domain == "currency":
-        found = bot.currency_parser.extract(message.content, profile.currency_code if profile else None, decimal)
+        currency = profile.currency_code if profile else None
+        found = [amount for part in fragments for amount in bot.currency_parser.extract(part, currency, decimal)]
         if not found:
             return False
         target_profile = profile if message.author.id == interaction.user.id else await bot.db.get(interaction.user.id)
@@ -35,12 +38,12 @@ async def process_message(bot, interaction, message, domain, text):
             target = bot.currency_config["default_target"]
         await bot.currency_cog.respond(interaction, found, target, text)
     elif domain == "unit":
-        found = bot.unit_parser.measurements(message.content, decimal)
+        found = [item for part in fragments for item in bot.unit_parser.measurements(part, decimal)]
         if not found:
             return False
         await bot.unit_cog.respond(interaction, found, text)
     else:
-        found = extract(message.content)
+        found = [item for part in fragments for item in extract(part)]
         if not found:
             return False
         lines = []

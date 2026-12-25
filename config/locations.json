@@ -200,5 +200,1619 @@
       "currency": "USD",
       "timezone": "America/Puerto_Rico"
     }
+  },
+  "Andorra": {
+    "Andorra": {
+      "currency": "EUR",
+      "timezone": "Europe/Andorra"
+    }
+  },
+  "United Arab Emirates": {
+    "Dubai": {
+      "currency": "AED",
+      "timezone": "Asia/Dubai"
+    }
+  },
+  "Afghanistan": {
+    "Kabul": {
+      "currency": "AFN",
+      "timezone": "Asia/Kabul"
+    }
+  },
+  "Antigua & Barbuda": {
+    "Antigua": {
+      "currency": "XCD",
+      "timezone": "America/Antigua"
+    }
+  },
+  "Anguilla": {
+    "Anguilla": {
+      "currency": "XCD",
+      "timezone": "America/Anguilla"
+    }
+  },
+  "Albania": {
+    "Tirane": {
+      "currency": "ALL",
+      "timezone": "Europe/Tirane"
+    }
+  },
+  "Armenia": {
+    "Yerevan": {
+      "currency": "AMD",
+      "timezone": "Asia/Yerevan"
+    }
+  },
+  "Angola": {
+    "Luanda": {
+      "currency": "AOA",
+      "timezone": "Africa/Luanda"
+    }
+  },
+  "American Samoa": {
+    "Pago Pago": {
+      "currency": "USD",
+      "timezone": "Pacific/Pago_Pago"
+    }
+  },
+  "Austria": {
+    "Vienna": {
+      "currency": "EUR",
+      "timezone": "Europe/Vienna"
+    }
+  },
+  "Australia": {
+    "Adelaide": {
+      "currency": "AUD",
+      "timezone": "Australia/Adelaide"
+    },
+    "Broken Hill": {
+      "currency": "AUD",
+      "timezone": "Australia/Broken_Hill"
+    },
+    "Brisbane": {
+      "currency": "AUD",
+      "timezone": "Australia/Brisbane"
+    },
+    "Darwin": {
+      "currency": "AUD",
+      "timezone": "Australia/Darwin"
+    },
+    "Eucla": {
+      "currency": "AUD",
+      "timezone": "Australia/Eucla"
+    },
+    "Hobart": {
+      "currency": "AUD",
+      "timezone": "Australia/Hobart"
+    },
+    "Lindeman": {
+      "currency": "AUD",
+      "timezone": "Australia/Lindeman"
+    },
+    "Lord Howe": {
+      "currency": "AUD",
+      "timezone": "Australia/Lord_Howe"
+    },
+    "Melbourne": {
+      "currency": "AUD",
+      "timezone": "Australia/Melbourne"
+    },
+    "Macquarie": {
+      "currency": "AUD",
+      "timezone": "Antarctica/Macquarie"
+    },
+    "Perth": {
+      "currency": "AUD",
+      "timezone": "Australia/Perth"
+    },
+    "Sydney": {
+      "currency": "AUD",
+      "timezone": "Australia/Sydney"
+    }
+  },
+  "Aruba": {
+    "Aruba": {
+      "currency": "AWG",
+      "timezone": "America/Aruba"
+    }
+  },
+  "Åland Islands": {
+    "Mariehamn": {
+      "currency": "EUR",
+      "timezone": "Europe/Mariehamn"
+    }
+  },
+  "Azerbaijan": {
+    "Baku": {
+      "currency": "AZN",
+      "timezone": "Asia/Baku"
+    }
+  },
+  "Bosnia & Herzegovina": {
+    "Sarajevo": {
+      "currency": "BAM",
+      "timezone": "Europe/Sarajevo"
+    }
+  },
+  "Barbados": {
+    "Barbados": {
+      "currency": "BBD",
+      "timezone": "America/Barbados"
+    }
+  },
+  "Bangladesh": {
+    "Dhaka": {
+      "currency": "BDT",
+      "timezone": "Asia/Dhaka"
+    }
+  },
+  "Belgium": {
+    "Brussels": {
+      "currency": "EUR",
+      "timezone": "Europe/Brussels"
+    }
+  },
+  "Burkina Faso": {
+    "Ouagadougou": {
+      "currency": "XOF",
+      "timezone": "Africa/Ouagadougou"
+    }
+  },
+  "Bulgaria": {
+    "Sofia": {
+      "currency": "EUR",
+      "timezone": "Europe/Sofia"
+    }
+  },
+  "Bahrain": {
+    "Bahrain": {
+      "currency": "BHD",
+      "timezone": "Asia/Bahrain"
+    }
+  },
+  "Burundi": {
+    "Bujumbura": {
+      "currency": "BIF",
+      "timezone": "Africa/Bujumbura"
+    }
+  },
+  "Benin": {
+    "Porto-Novo": {
+      "currency": "XOF",
+      "timezone": "Africa/Porto-Novo"
+    }
+  },
+  "St. Barthélemy": {
+    "St Barthelemy": {
+      "currency": "EUR",
+      "timezone": "America/St_Barthelemy"
+    }
+  },
+  "Bermuda": {
+    "Bermuda": {
+      "currency": "BMD",
+      "timezone": "Atlantic/Bermuda"
+    }
+  },
+  "Brunei": {
+    "Brunei": {
+      "currency": "BND",
+      "timezone": "Asia/Brunei"
+    }
+  },
+  "Caribbean Netherlands": {
+    "Kralendijk": {
+      "currency": "USD",
+      "timezone": "America/Kralendijk"
+    }
+  },
+  "Bahamas": {
+    "Nassau": {
+      "currency": "BSD",
+      "timezone": "America/Nassau"
+    }
+  },
+  "Bhutan": {
+    "Thimphu": {
+      "currency": "BTN",
+      "timezone": "Asia/Thimphu"
+    }
+  },
+  "Botswana": {
+    "Gaborone": {
+      "currency": "BWP",
+      "timezone": "Africa/Gaborone"
+    }
+  },
+  "Belarus": {
+    "Minsk": {
+      "currency": "BYN",
+      "timezone": "Europe/Minsk"
+    }
+  },
+  "Belize": {
+    "Belize": {
+      "currency": "BZD",
+      "timezone": "America/Belize"
+    }
+  },
+  "Cocos (Keeling) Islands": {
+    "Cocos": {
+      "currency": "AUD",
+      "timezone": "Indian/Cocos"
+    }
+  },
+  "Congo - Kinshasa": {
+    "Lubumbashi": {
+      "currency": "CDF",
+      "timezone": "Africa/Lubumbashi"
+    },
+    "Kinshasa": {
+      "currency": "CDF",
+      "timezone": "Africa/Kinshasa"
+    }
+  },
+  "Central African Republic": {
+    "Bangui": {
+      "currency": "XAF",
+      "timezone": "Africa/Bangui"
+    }
+  },
+  "Congo - Brazzaville": {
+    "Brazzaville": {
+      "currency": "XAF",
+      "timezone": "Africa/Brazzaville"
+    }
+  },
+  "Switzerland": {
+    "Zurich": {
+      "currency": "CHF",
+      "timezone": "Europe/Zurich"
+    }
+  },
+  "Côte d’Ivoire": {
+    "Abidjan": {
+      "currency": "XOF",
+      "timezone": "Africa/Abidjan"
+    }
+  },
+  "Cook Islands": {
+    "Rarotonga": {
+      "currency": "NZD",
+      "timezone": "Pacific/Rarotonga"
+    }
+  },
+  "Cameroon": {
+    "Douala": {
+      "currency": "XAF",
+      "timezone": "Africa/Douala"
+    }
+  },
+  "China": {
+    "Shanghai": {
+      "currency": "CNY",
+      "timezone": "Asia/Shanghai"
+    },
+    "Urumqi": {
+      "currency": "CNY",
+      "timezone": "Asia/Urumqi"
+    }
+  },
+  "Cuba": {
+    "Havana": {
+      "currency": "CUP",
+      "timezone": "America/Havana"
+    }
+  },
+  "Cape Verde": {
+    "Cape Verde": {
+      "currency": "CVE",
+      "timezone": "Atlantic/Cape_Verde"
+    }
+  },
+  "Curaçao": {
+    "Curacao": {
+      "currency": "XCG",
+      "timezone": "America/Curacao"
+    }
+  },
+  "Christmas Island": {
+    "Christmas": {
+      "currency": "AUD",
+      "timezone": "Indian/Christmas"
+    }
+  },
+  "Cyprus": {
+    "Famagusta": {
+      "currency": "EUR",
+      "timezone": "Asia/Famagusta"
+    },
+    "Nicosia": {
+      "currency": "EUR",
+      "timezone": "Asia/Nicosia"
+    }
+  },
+  "Czechia": {
+    "Prague": {
+      "currency": "CZK",
+      "timezone": "Europe/Prague"
+    }
+  },
+  "Germany": {
+    "Berlin": {
+      "currency": "EUR",
+      "timezone": "Europe/Berlin"
+    },
+    "Busingen": {
+      "currency": "EUR",
+      "timezone": "Europe/Busingen"
+    }
+  },
+  "Djibouti": {
+    "Djibouti": {
+      "currency": "DJF",
+      "timezone": "Africa/Djibouti"
+    }
+  },
+  "Denmark": {
+    "Copenhagen": {
+      "currency": "DKK",
+      "timezone": "Europe/Copenhagen"
+    }
+  },
+  "Dominica": {
+    "Dominica": {
+      "currency": "XCD",
+      "timezone": "America/Dominica"
+    }
+  },
+  "Algeria": {
+    "Algiers": {
+      "currency": "DZD",
+      "timezone": "Africa/Algiers"
+    }
+  },
+  "Estonia": {
+    "Tallinn": {
+      "currency": "EUR",
+      "timezone": "Europe/Tallinn"
+    }
+  },
+  "Egypt": {
+    "Cairo": {
+      "currency": "EGP",
+      "timezone": "Africa/Cairo"
+    }
+  },
+  "Western Sahara": {
+    "El Aaiun": {
+      "currency": "MAD",
+      "timezone": "Africa/El_Aaiun"
+    }
+  },
+  "Eritrea": {
+    "Asmara": {
+      "currency": "ERN",
+      "timezone": "Africa/Asmara"
+    }
+  },
+  "Ethiopia": {
+    "Addis Ababa": {
+      "currency": "ETB",
+      "timezone": "Africa/Addis_Ababa"
+    }
+  },
+  "Finland": {
+    "Helsinki": {
+      "currency": "EUR",
+      "timezone": "Europe/Helsinki"
+    }
+  },
+  "Fiji": {
+    "Fiji": {
+      "currency": "FJD",
+      "timezone": "Pacific/Fiji"
+    }
+  },
+  "Falkland Islands": {
+    "Stanley": {
+      "currency": "FKP",
+      "timezone": "Atlantic/Stanley"
+    }
+  },
+  "Micronesia": {
+    "Kosrae": {
+      "currency": "USD",
+      "timezone": "Pacific/Kosrae"
+    },
+    "Pohnpei": {
+      "currency": "USD",
+      "timezone": "Pacific/Pohnpei"
+    },
+    "Chuuk": {
+      "currency": "USD",
+      "timezone": "Pacific/Chuuk"
+    }
+  },
+  "Faroe Islands": {
+    "Faroe": {
+      "currency": "DKK",
+      "timezone": "Atlantic/Faroe"
+    }
+  },
+  "France": {
+    "Paris": {
+      "currency": "EUR",
+      "timezone": "Europe/Paris"
+    }
+  },
+  "Gabon": {
+    "Libreville": {
+      "currency": "XAF",
+      "timezone": "Africa/Libreville"
+    }
+  },
+  "Grenada": {
+    "Grenada": {
+      "currency": "XCD",
+      "timezone": "America/Grenada"
+    }
+  },
+  "Georgia": {
+    "Tbilisi": {
+      "currency": "GEL",
+      "timezone": "Asia/Tbilisi"
+    }
+  },
+  "French Guiana": {
+    "Cayenne": {
+      "currency": "EUR",
+      "timezone": "America/Cayenne"
+    }
+  },
+  "Guernsey": {
+    "Guernsey": {
+      "currency": "GBP",
+      "timezone": "Europe/Guernsey"
+    }
+  },
+  "Ghana": {
+    "Accra": {
+      "currency": "GHS",
+      "timezone": "Africa/Accra"
+    }
+  },
+  "Gibraltar": {
+    "Gibraltar": {
+      "currency": "GIP",
+      "timezone": "Europe/Gibraltar"
+    }
+  },
+  "Greenland": {
+    "Danmarkshavn": {
+      "currency": "DKK",
+      "timezone": "America/Danmarkshavn"
+    },
+    "Nuuk": {
+      "currency": "DKK",
+      "timezone": "America/Nuuk"
+    },
+    "Scoresbysund": {
+      "currency": "DKK",
+      "timezone": "America/Scoresbysund"
+    },
+    "Thule": {
+      "currency": "DKK",
+      "timezone": "America/Thule"
+    }
+  },
+  "Gambia": {
+    "Banjul": {
+      "currency": "GMD",
+      "timezone": "Africa/Banjul"
+    }
+  },
+  "Guinea": {
+    "Conakry": {
+      "currency": "GNF",
+      "timezone": "Africa/Conakry"
+    }
+  },
+  "Guadeloupe": {
+    "Guadeloupe": {
+      "currency": "EUR",
+      "timezone": "America/Guadeloupe"
+    }
+  },
+  "Equatorial Guinea": {
+    "Malabo": {
+      "currency": "XAF",
+      "timezone": "Africa/Malabo"
+    }
+  },
+  "Greece": {
+    "Athens": {
+      "currency": "EUR",
+      "timezone": "Europe/Athens"
+    }
+  },
+  "South Georgia & South Sandwich Islands": {
+    "South Georgia": {
+      "currency": "GBP",
+      "timezone": "Atlantic/South_Georgia"
+    }
+  },
+  "Guam": {
+    "Guam": {
+      "currency": "USD",
+      "timezone": "Pacific/Guam"
+    }
+  },
+  "Guinea-Bissau": {
+    "Bissau": {
+      "currency": "XOF",
+      "timezone": "Africa/Bissau"
+    }
+  },
+  "Guyana": {
+    "Guyana": {
+      "currency": "GYD",
+      "timezone": "America/Guyana"
+    }
+  },
+  "Hong Kong SAR China": {
+    "Hong Kong": {
+      "currency": "HKD",
+      "timezone": "Asia/Hong_Kong"
+    }
+  },
+  "Croatia": {
+    "Zagreb": {
+      "currency": "EUR",
+      "timezone": "Europe/Zagreb"
+    }
+  },
+  "Haiti": {
+    "Port-au-Prince": {
+      "currency": "HTG",
+      "timezone": "America/Port-au-Prince"
+    }
+  },
+  "Hungary": {
+    "Budapest": {
+      "currency": "HUF",
+      "timezone": "Europe/Budapest"
+    }
+  },
+  "Indonesia": {
+    "Jayapura": {
+      "currency": "IDR",
+      "timezone": "Asia/Jayapura"
+    },
+    "Jakarta": {
+      "currency": "IDR",
+      "timezone": "Asia/Jakarta"
+    },
+    "Makassar": {
+      "currency": "IDR",
+      "timezone": "Asia/Makassar"
+    },
+    "Pontianak": {
+      "currency": "IDR",
+      "timezone": "Asia/Pontianak"
+    }
+  },
+  "Ireland": {
+    "Dublin": {
+      "currency": "EUR",
+      "timezone": "Europe/Dublin"
+    }
+  },
+  "Israel": {
+    "Jerusalem": {
+      "currency": "ILS",
+      "timezone": "Asia/Jerusalem"
+    }
+  },
+  "Isle of Man": {
+    "Isle of Man": {
+      "currency": "GBP",
+      "timezone": "Europe/Isle_of_Man"
+    }
+  },
+  "India": {
+    "Kolkata": {
+      "currency": "INR",
+      "timezone": "Asia/Kolkata"
+    }
+  },
+  "British Indian Ocean Territory": {
+    "Chagos": {
+      "currency": "USD",
+      "timezone": "Indian/Chagos"
+    }
+  },
+  "Iraq": {
+    "Baghdad": {
+      "currency": "IQD",
+      "timezone": "Asia/Baghdad"
+    }
+  },
+  "Iran": {
+    "Tehran": {
+      "currency": "IRR",
+      "timezone": "Asia/Tehran"
+    }
+  },
+  "Iceland": {
+    "Reykjavik": {
+      "currency": "ISK",
+      "timezone": "Atlantic/Reykjavik"
+    }
+  },
+  "Italy": {
+    "Rome": {
+      "currency": "EUR",
+      "timezone": "Europe/Rome"
+    }
+  },
+  "Jersey": {
+    "Jersey": {
+      "currency": "GBP",
+      "timezone": "Europe/Jersey"
+    }
+  },
+  "Jamaica": {
+    "Jamaica": {
+      "currency": "JMD",
+      "timezone": "America/Jamaica"
+    }
+  },
+  "Jordan": {
+    "Amman": {
+      "currency": "JOD",
+      "timezone": "Asia/Amman"
+    }
+  },
+  "Kenya": {
+    "Nairobi": {
+      "currency": "KES",
+      "timezone": "Africa/Nairobi"
+    }
+  },
+  "Kyrgyzstan": {
+    "Bishkek": {
+      "currency": "KGS",
+      "timezone": "Asia/Bishkek"
+    }
+  },
+  "Cambodia": {
+    "Phnom Penh": {
+      "currency": "KHR",
+      "timezone": "Asia/Phnom_Penh"
+    }
+  },
+  "Kiribati": {
+    "Kiritimati": {
+      "currency": "AUD",
+      "timezone": "Pacific/Kiritimati"
+    },
+    "Kanton": {
+      "currency": "AUD",
+      "timezone": "Pacific/Kanton"
+    },
+    "Tarawa": {
+      "currency": "AUD",
+      "timezone": "Pacific/Tarawa"
+    }
+  },
+  "Comoros": {
+    "Comoro": {
+      "currency": "KMF",
+      "timezone": "Indian/Comoro"
+    }
+  },
+  "St. Kitts & Nevis": {
+    "St Kitts": {
+      "currency": "XCD",
+      "timezone": "America/St_Kitts"
+    }
+  },
+  "North Korea": {
+    "Pyongyang": {
+      "currency": "KPW",
+      "timezone": "Asia/Pyongyang"
+    }
+  },
+  "South Korea": {
+    "Seoul": {
+      "currency": "KRW",
+      "timezone": "Asia/Seoul"
+    }
+  },
+  "Kuwait": {
+    "Kuwait": {
+      "currency": "KWD",
+      "timezone": "Asia/Kuwait"
+    }
+  },
+  "Cayman Islands": {
+    "Cayman": {
+      "currency": "KYD",
+      "timezone": "America/Cayman"
+    }
+  },
+  "Kazakhstan": {
+    "Aqtau": {
+      "currency": "KZT",
+      "timezone": "Asia/Aqtau"
+    },
+    "Aqtobe": {
+      "currency": "KZT",
+      "timezone": "Asia/Aqtobe"
+    },
+    "Almaty": {
+      "currency": "KZT",
+      "timezone": "Asia/Almaty"
+    },
+    "Atyrau": {
+      "currency": "KZT",
+      "timezone": "Asia/Atyrau"
+    },
+    "Qostanay": {
+      "currency": "KZT",
+      "timezone": "Asia/Qostanay"
+    },
+    "Qyzylorda": {
+      "currency": "KZT",
+      "timezone": "Asia/Qyzylorda"
+    },
+    "Oral": {
+      "currency": "KZT",
+      "timezone": "Asia/Oral"
+    }
+  },
+  "Laos": {
+    "Vientiane": {
+      "currency": "LAK",
+      "timezone": "Asia/Vientiane"
+    }
+  },
+  "Lebanon": {
+    "Beirut": {
+      "currency": "LBP",
+      "timezone": "Asia/Beirut"
+    }
+  },
+  "St. Lucia": {
+    "St Lucia": {
+      "currency": "XCD",
+      "timezone": "America/St_Lucia"
+    }
+  },
+  "Liechtenstein": {
+    "Vaduz": {
+      "currency": "CHF",
+      "timezone": "Europe/Vaduz"
+    }
+  },
+  "Sri Lanka": {
+    "Colombo": {
+      "currency": "LKR",
+      "timezone": "Asia/Colombo"
+    }
+  },
+  "Liberia": {
+    "Monrovia": {
+      "currency": "LRD",
+      "timezone": "Africa/Monrovia"
+    }
+  },
+  "Lesotho": {
+    "Maseru": {
+      "currency": "LSL",
+      "timezone": "Africa/Maseru"
+    }
+  },
+  "Lithuania": {
+    "Vilnius": {
+      "currency": "EUR",
+      "timezone": "Europe/Vilnius"
+    }
+  },
+  "Luxembourg": {
+    "Luxembourg": {
+      "currency": "EUR",
+      "timezone": "Europe/Luxembourg"
+    }
+  },
+  "Latvia": {
+    "Riga": {
+      "currency": "EUR",
+      "timezone": "Europe/Riga"
+    }
+  },
+  "Libya": {
+    "Tripoli": {
+      "currency": "LYD",
+      "timezone": "Africa/Tripoli"
+    }
+  },
+  "Morocco": {
+    "Casablanca": {
+      "currency": "MAD",
+      "timezone": "Africa/Casablanca"
+    }
+  },
+  "Monaco": {
+    "Monaco": {
+      "currency": "EUR",
+      "timezone": "Europe/Monaco"
+    }
+  },
+  "Moldova": {
+    "Chisinau": {
+      "currency": "MDL",
+      "timezone": "Europe/Chisinau"
+    }
+  },
+  "Montenegro": {
+    "Podgorica": {
+      "currency": "EUR",
+      "timezone": "Europe/Podgorica"
+    }
+  },
+  "St. Martin": {
+    "Marigot": {
+      "currency": "EUR",
+      "timezone": "America/Marigot"
+    }
+  },
+  "Madagascar": {
+    "Antananarivo": {
+      "currency": "MGA",
+      "timezone": "Indian/Antananarivo"
+    }
+  },
+  "Marshall Islands": {
+    "Kwajalein": {
+      "currency": "USD",
+      "timezone": "Pacific/Kwajalein"
+    },
+    "Majuro": {
+      "currency": "USD",
+      "timezone": "Pacific/Majuro"
+    }
+  },
+  "North Macedonia": {
+    "Skopje": {
+      "currency": "MKD",
+      "timezone": "Europe/Skopje"
+    }
+  },
+  "Mali": {
+    "Bamako": {
+      "currency": "XOF",
+      "timezone": "Africa/Bamako"
+    }
+  },
+  "Myanmar (Burma)": {
+    "Yangon": {
+      "currency": "MMK",
+      "timezone": "Asia/Yangon"
+    }
+  },
+  "Mongolia": {
+    "Hovd": {
+      "currency": "MNT",
+      "timezone": "Asia/Hovd"
+    },
+    "Ulaanbaatar": {
+      "currency": "MNT",
+      "timezone": "Asia/Ulaanbaatar"
+    }
+  },
+  "Macao SAR China": {
+    "Macau": {
+      "currency": "MOP",
+      "timezone": "Asia/Macau"
+    }
+  },
+  "Northern Mariana Islands": {
+    "Saipan": {
+      "currency": "USD",
+      "timezone": "Pacific/Saipan"
+    }
+  },
+  "Martinique": {
+    "Martinique": {
+      "currency": "EUR",
+      "timezone": "America/Martinique"
+    }
+  },
+  "Mauritania": {
+    "Nouakchott": {
+      "currency": "MRU",
+      "timezone": "Africa/Nouakchott"
+    }
+  },
+  "Montserrat": {
+    "Montserrat": {
+      "currency": "XCD",
+      "timezone": "America/Montserrat"
+    }
+  },
+  "Malta": {
+    "Malta": {
+      "currency": "EUR",
+      "timezone": "Europe/Malta"
+    }
+  },
+  "Mauritius": {
+    "Mauritius": {
+      "currency": "MUR",
+      "timezone": "Indian/Mauritius"
+    }
+  },
+  "Maldives": {
+    "Maldives": {
+      "currency": "MVR",
+      "timezone": "Indian/Maldives"
+    }
+  },
+  "Malawi": {
+    "Blantyre": {
+      "currency": "MWK",
+      "timezone": "Africa/Blantyre"
+    }
+  },
+  "Malaysia": {
+    "Kuching": {
+      "currency": "MYR",
+      "timezone": "Asia/Kuching"
+    },
+    "Kuala Lumpur": {
+      "currency": "MYR",
+      "timezone": "Asia/Kuala_Lumpur"
+    }
+  },
+  "Mozambique": {
+    "Maputo": {
+      "currency": "MZN",
+      "timezone": "Africa/Maputo"
+    }
+  },
+  "Namibia": {
+    "Windhoek": {
+      "currency": "NAD",
+      "timezone": "Africa/Windhoek"
+    }
+  },
+  "New Caledonia": {
+    "Noumea": {
+      "currency": "XPF",
+      "timezone": "Pacific/Noumea"
+    }
+  },
+  "Niger": {
+    "Niamey": {
+      "currency": "XOF",
+      "timezone": "Africa/Niamey"
+    }
+  },
+  "Norfolk Island": {
+    "Norfolk": {
+      "currency": "AUD",
+      "timezone": "Pacific/Norfolk"
+    }
+  },
+  "Nigeria": {
+    "Lagos": {
+      "currency": "NGN",
+      "timezone": "Africa/Lagos"
+    }
+  },
+  "Netherlands": {
+    "Amsterdam": {
+      "currency": "EUR",
+      "timezone": "Europe/Amsterdam"
+    }
+  },
+  "Norway": {
+    "Oslo": {
+      "currency": "NOK",
+      "timezone": "Europe/Oslo"
+    }
+  },
+  "Nepal": {
+    "Kathmandu": {
+      "currency": "NPR",
+      "timezone": "Asia/Kathmandu"
+    }
+  },
+  "Nauru": {
+    "Nauru": {
+      "currency": "AUD",
+      "timezone": "Pacific/Nauru"
+    }
+  },
+  "Niue": {
+    "Niue": {
+      "currency": "NZD",
+      "timezone": "Pacific/Niue"
+    }
+  },
+  "New Zealand": {
+    "Auckland": {
+      "currency": "NZD",
+      "timezone": "Pacific/Auckland"
+    },
+    "Chatham": {
+      "currency": "NZD",
+      "timezone": "Pacific/Chatham"
+    }
+  },
+  "Oman": {
+    "Muscat": {
+      "currency": "OMR",
+      "timezone": "Asia/Muscat"
+    }
+  },
+  "Panama": {
+    "Panama": {
+      "currency": "PAB",
+      "timezone": "America/Panama"
+    }
+  },
+  "French Polynesia": {
+    "Gambier": {
+      "currency": "XPF",
+      "timezone": "Pacific/Gambier"
+    },
+    "Marquesas": {
+      "currency": "XPF",
+      "timezone": "Pacific/Marquesas"
+    },
+    "Tahiti": {
+      "currency": "XPF",
+      "timezone": "Pacific/Tahiti"
+    }
+  },
+  "Papua New Guinea": {
+    "Port Moresby": {
+      "currency": "PGK",
+      "timezone": "Pacific/Port_Moresby"
+    },
+    "Bougainville": {
+      "currency": "PGK",
+      "timezone": "Pacific/Bougainville"
+    }
+  },
+  "Philippines": {
+    "Manila": {
+      "currency": "PHP",
+      "timezone": "Asia/Manila"
+    }
+  },
+  "Pakistan": {
+    "Karachi": {
+      "currency": "PKR",
+      "timezone": "Asia/Karachi"
+    }
+  },
+  "Poland": {
+    "Warsaw": {
+      "currency": "PLN",
+      "timezone": "Europe/Warsaw"
+    }
+  },
+  "St. Pierre & Miquelon": {
+    "Miquelon": {
+      "currency": "EUR",
+      "timezone": "America/Miquelon"
+    }
+  },
+  "Pitcairn Islands": {
+    "Pitcairn": {
+      "currency": "NZD",
+      "timezone": "Pacific/Pitcairn"
+    }
+  },
+  "Palestinian Territories": {
+    "Gaza": {
+      "currency": "ILS",
+      "timezone": "Asia/Gaza"
+    },
+    "Hebron": {
+      "currency": "ILS",
+      "timezone": "Asia/Hebron"
+    }
+  },
+  "Portugal": {
+    "Madeira": {
+      "currency": "EUR",
+      "timezone": "Atlantic/Madeira"
+    },
+    "Lisbon": {
+      "currency": "EUR",
+      "timezone": "Europe/Lisbon"
+    },
+    "Azores": {
+      "currency": "EUR",
+      "timezone": "Atlantic/Azores"
+    }
+  },
+  "Palau": {
+    "Palau": {
+      "currency": "USD",
+      "timezone": "Pacific/Palau"
+    }
+  },
+  "Qatar": {
+    "Qatar": {
+      "currency": "QAR",
+      "timezone": "Asia/Qatar"
+    }
+  },
+  "Réunion": {
+    "Reunion": {
+      "currency": "EUR",
+      "timezone": "Indian/Reunion"
+    }
+  },
+  "Romania": {
+    "Bucharest": {
+      "currency": "RON",
+      "timezone": "Europe/Bucharest"
+    }
+  },
+  "Serbia": {
+    "Belgrade": {
+      "currency": "RSD",
+      "timezone": "Europe/Belgrade"
+    }
+  },
+  "Russia": {
+    "Astrakhan": {
+      "currency": "RUB",
+      "timezone": "Europe/Astrakhan"
+    },
+    "Barnaul": {
+      "currency": "RUB",
+      "timezone": "Asia/Barnaul"
+    },
+    "Chita": {
+      "currency": "RUB",
+      "timezone": "Asia/Chita"
+    },
+    "Anadyr": {
+      "currency": "RUB",
+      "timezone": "Asia/Anadyr"
+    },
+    "Magadan": {
+      "currency": "RUB",
+      "timezone": "Asia/Magadan"
+    },
+    "Irkutsk": {
+      "currency": "RUB",
+      "timezone": "Asia/Irkutsk"
+    },
+    "Kaliningrad": {
+      "currency": "RUB",
+      "timezone": "Europe/Kaliningrad"
+    },
+    "Khandyga": {
+      "currency": "RUB",
+      "timezone": "Asia/Khandyga"
+    },
+    "Krasnoyarsk": {
+      "currency": "RUB",
+      "timezone": "Asia/Krasnoyarsk"
+    },
+    "Samara": {
+      "currency": "RUB",
+      "timezone": "Europe/Samara"
+    },
+    "Kirov": {
+      "currency": "RUB",
+      "timezone": "Europe/Kirov"
+    },
+    "Moscow": {
+      "currency": "RUB",
+      "timezone": "Europe/Moscow"
+    },
+    "Novokuznetsk": {
+      "currency": "RUB",
+      "timezone": "Asia/Novokuznetsk"
+    },
+    "Omsk": {
+      "currency": "RUB",
+      "timezone": "Asia/Omsk"
+    },
+    "Novosibirsk": {
+      "currency": "RUB",
+      "timezone": "Asia/Novosibirsk"
+    },
+    "Kamchatka": {
+      "currency": "RUB",
+      "timezone": "Asia/Kamchatka"
+    },
+    "Saratov": {
+      "currency": "RUB",
+      "timezone": "Europe/Saratov"
+    },
+    "Srednekolymsk": {
+      "currency": "RUB",
+      "timezone": "Asia/Srednekolymsk"
+    },
+    "Tomsk": {
+      "currency": "RUB",
+      "timezone": "Asia/Tomsk"
+    },
+    "Ulyanovsk": {
+      "currency": "RUB",
+      "timezone": "Europe/Ulyanovsk"
+    },
+    "Ust-Nera": {
+      "currency": "RUB",
+      "timezone": "Asia/Ust-Nera"
+    },
+    "Sakhalin": {
+      "currency": "RUB",
+      "timezone": "Asia/Sakhalin"
+    },
+    "Volgograd": {
+      "currency": "RUB",
+      "timezone": "Europe/Volgograd"
+    },
+    "Vladivostok": {
+      "currency": "RUB",
+      "timezone": "Asia/Vladivostok"
+    },
+    "Yekaterinburg": {
+      "currency": "RUB",
+      "timezone": "Asia/Yekaterinburg"
+    },
+    "Yakutsk": {
+      "currency": "RUB",
+      "timezone": "Asia/Yakutsk"
+    }
+  },
+  "Rwanda": {
+    "Kigali": {
+      "currency": "RWF",
+      "timezone": "Africa/Kigali"
+    }
+  },
+  "Saudi Arabia": {
+    "Riyadh": {
+      "currency": "SAR",
+      "timezone": "Asia/Riyadh"
+    }
+  },
+  "Solomon Islands": {
+    "Guadalcanal": {
+      "currency": "SBD",
+      "timezone": "Pacific/Guadalcanal"
+    }
+  },
+  "Seychelles": {
+    "Mahe": {
+      "currency": "SCR",
+      "timezone": "Indian/Mahe"
+    }
+  },
+  "Sudan": {
+    "Khartoum": {
+      "currency": "SDG",
+      "timezone": "Africa/Khartoum"
+    }
+  },
+  "Sweden": {
+    "Stockholm": {
+      "currency": "SEK",
+      "timezone": "Europe/Stockholm"
+    }
+  },
+  "Singapore": {
+    "Singapore": {
+      "currency": "SGD",
+      "timezone": "Asia/Singapore"
+    }
+  },
+  "St. Helena, Ascension & Tristan da Cunha": {
+    "St Helena": {
+      "currency": "SHP",
+      "timezone": "Atlantic/St_Helena"
+    }
+  },
+  "Slovenia": {
+    "Ljubljana": {
+      "currency": "EUR",
+      "timezone": "Europe/Ljubljana"
+    }
+  },
+  "Svalbard & Jan Mayen": {
+    "Longyearbyen": {
+      "currency": "NOK",
+      "timezone": "Arctic/Longyearbyen"
+    }
+  },
+  "Slovakia": {
+    "Bratislava": {
+      "currency": "EUR",
+      "timezone": "Europe/Bratislava"
+    }
+  },
+  "Sierra Leone": {
+    "Freetown": {
+      "currency": "SLE",
+      "timezone": "Africa/Freetown"
+    }
+  },
+  "San Marino": {
+    "San Marino": {
+      "currency": "EUR",
+      "timezone": "Europe/San_Marino"
+    }
+  },
+  "Senegal": {
+    "Dakar": {
+      "currency": "XOF",
+      "timezone": "Africa/Dakar"
+    }
+  },
+  "Somalia": {
+    "Mogadishu": {
+      "currency": "SOS",
+      "timezone": "Africa/Mogadishu"
+    }
+  },
+  "Suriname": {
+    "Paramaribo": {
+      "currency": "SRD",
+      "timezone": "America/Paramaribo"
+    }
+  },
+  "South Sudan": {
+    "Juba": {
+      "currency": "SSP",
+      "timezone": "Africa/Juba"
+    }
+  },
+  "São Tomé & Príncipe": {
+    "Sao Tome": {
+      "currency": "STN",
+      "timezone": "Africa/Sao_Tome"
+    }
+  },
+  "Sint Maarten": {
+    "Lower Princes": {
+      "currency": "XCG",
+      "timezone": "America/Lower_Princes"
+    }
+  },
+  "Syria": {
+    "Damascus": {
+      "currency": "SYP",
+      "timezone": "Asia/Damascus"
+    }
+  },
+  "Eswatini": {
+    "Mbabane": {
+      "currency": "SZL",
+      "timezone": "Africa/Mbabane"
+    }
+  },
+  "Turks & Caicos Islands": {
+    "Grand Turk": {
+      "currency": "USD",
+      "timezone": "America/Grand_Turk"
+    }
+  },
+  "Chad": {
+    "Ndjamena": {
+      "currency": "XAF",
+      "timezone": "Africa/Ndjamena"
+    }
+  },
+  "French Southern and Antarctic Lands": {
+    "Kerguelen": {
+      "currency": "EUR",
+      "timezone": "Indian/Kerguelen"
+    }
+  },
+  "Togo": {
+    "Lome": {
+      "currency": "XOF",
+      "timezone": "Africa/Lome"
+    }
+  },
+  "Thailand": {
+    "Bangkok": {
+      "currency": "THB",
+      "timezone": "Asia/Bangkok"
+    }
+  },
+  "Tajikistan": {
+    "Dushanbe": {
+      "currency": "TJS",
+      "timezone": "Asia/Dushanbe"
+    }
+  },
+  "Tokelau": {
+    "Fakaofo": {
+      "currency": "NZD",
+      "timezone": "Pacific/Fakaofo"
+    }
+  },
+  "Timor-Leste": {
+    "Dili": {
+      "currency": "USD",
+      "timezone": "Asia/Dili"
+    }
+  },
+  "Turkmenistan": {
+    "Ashgabat": {
+      "currency": "TMT",
+      "timezone": "Asia/Ashgabat"
+    }
+  },
+  "Tunisia": {
+    "Tunis": {
+      "currency": "TND",
+      "timezone": "Africa/Tunis"
+    }
+  },
+  "Tonga": {
+    "Tongatapu": {
+      "currency": "TOP",
+      "timezone": "Pacific/Tongatapu"
+    }
+  },
+  "Türkiye": {
+    "Istanbul": {
+      "currency": "TRY",
+      "timezone": "Europe/Istanbul"
+    }
+  },
+  "Trinidad & Tobago": {
+    "Port of Spain": {
+      "currency": "TTD",
+      "timezone": "America/Port_of_Spain"
+    }
+  },
+  "Tuvalu": {
+    "Funafuti": {
+      "currency": "AUD",
+      "timezone": "Pacific/Funafuti"
+    }
+  },
+  "Taiwan": {
+    "Taipei": {
+      "currency": "TWD",
+      "timezone": "Asia/Taipei"
+    }
+  },
+  "Tanzania": {
+    "Dar es Salaam": {
+      "currency": "TZS",
+      "timezone": "Africa/Dar_es_Salaam"
+    }
+  },
+  "Ukraine": {
+    "Kyiv": {
+      "currency": "UAH",
+      "timezone": "Europe/Kyiv"
+    },
+    "Simferopol": {
+      "currency": "UAH",
+      "timezone": "Europe/Simferopol"
+    }
+  },
+  "Uganda": {
+    "Kampala": {
+      "currency": "UGX",
+      "timezone": "Africa/Kampala"
+    }
+  },
+  "U.S. Outlying Islands": {
+    "Wake": {
+      "currency": "USD",
+      "timezone": "Pacific/Wake"
+    },
+    "Midway": {
+      "currency": "USD",
+      "timezone": "Pacific/Midway"
+    }
+  },
+  "Uzbekistan": {
+    "Samarkand": {
+      "currency": "UZS",
+      "timezone": "Asia/Samarkand"
+    },
+    "Tashkent": {
+      "currency": "UZS",
+      "timezone": "Asia/Tashkent"
+    }
+  },
+  "Vatican City": {
+    "Vatican": {
+      "currency": "EUR",
+      "timezone": "Europe/Vatican"
+    }
+  },
+  "St. Vincent & Grenadines": {
+    "St Vincent": {
+      "currency": "XCD",
+      "timezone": "America/St_Vincent"
+    }
+  },
+  "British Virgin Islands": {
+    "Tortola": {
+      "currency": "USD",
+      "timezone": "America/Tortola"
+    }
+  },
+  "U.S. Virgin Islands": {
+    "St Thomas": {
+      "currency": "USD",
+      "timezone": "America/St_Thomas"
+    }
+  },
+  "Vietnam": {
+    "Ho Chi Minh": {
+      "currency": "VND",
+      "timezone": "Asia/Ho_Chi_Minh"
+    }
+  },
+  "Vanuatu": {
+    "Efate": {
+      "currency": "VUV",
+      "timezone": "Pacific/Efate"
+    }
+  },
+  "Wallis & Futuna": {
+    "Wallis": {
+      "currency": "XPF",
+      "timezone": "Pacific/Wallis"
+    }
+  },
+  "Samoa": {
+    "Apia": {
+      "currency": "WST",
+      "timezone": "Pacific/Apia"
+    }
+  },
+  "Yemen": {
+    "Aden": {
+      "currency": "YER",
+      "timezone": "Asia/Aden"
+    }
+  },
+  "Mayotte": {
+    "Mayotte": {
+      "currency": "EUR",
+      "timezone": "Indian/Mayotte"
+    }
+  },
+  "South Africa": {
+    "Johannesburg": {
+      "currency": "ZAR",
+      "timezone": "Africa/Johannesburg"
+    }
+  },
+  "Zambia": {
+    "Lusaka": {
+      "currency": "ZMW",
+      "timezone": "Africa/Lusaka"
+    }
+  },
+  "Zimbabwe": {
+    "Harare": {
+      "currency": "ZWG",
+      "timezone": "Africa/Harare"
+    }
   }
 }

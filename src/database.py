@@ -30,12 +30,27 @@ class Database:
                     decimal_separator TEXT NOT NULL CHECK (decimal_separator IN ('.', ','))
                 )
             """)
+            # Older databases constrained language to English and Spanish.
+            await db.execute("BEGIN IMMEDIATE")
+            async with db.execute(
+                "SELECT sql FROM sqlite_master WHERE type='table' AND name='preferences'"
+            ) as cursor:
+                schema = await cursor.fetchone()
+            migrate = schema and "CHECK" in schema[0].upper()
+            if migrate:
+                await db.execute("ALTER TABLE preferences RENAME TO old_preferences")
             await db.execute("""
                 CREATE TABLE IF NOT EXISTS preferences (
                     user_id INTEGER PRIMARY KEY,
-                    language TEXT NOT NULL CHECK (language IN ('en', 'es'))
+                    language TEXT NOT NULL
                 )
             """)
+            if migrate:
+                await db.execute("""
+                    INSERT INTO preferences (user_id, language)
+                    SELECT user_id, language FROM old_preferences
+                """)
+                await db.execute("DROP TABLE old_preferences")
             await db.commit()
 
     async def get(self, user_id):
@@ -59,7 +74,6 @@ class Database:
             """, (profile.user_id, profile.country, profile.city, profile.currency_code,
                   profile.timezone, profile.decimal_separator))
             await db.commit()
-
 
     async def language(self, user_id):
         async with aiosqlite.connect(self.path) as db:

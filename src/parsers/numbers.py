@@ -29,6 +29,13 @@ def parse_number(raw_str: str, decimal_pref: str = ".") -> Decimal:
 
 
 def parse_price_number(raw, decimal):
+    if re.fullmatch(r"[+-]?[0-9]{1,2}(?:,[0-9]{2})+,[0-9]{3}(?:[.][0-9]+)?", raw):
+        return parse_number(raw.replace(",", ""), ".")
+    # Mixed separators identify the decimal mark by position.
+    if "." in raw and "," in raw:
+        decimal = "." if raw.rfind(".") > raw.rfind(",") else ","
+    elif raw.count(decimal) > 1:
+        decimal = "," if decimal == "." else "."
     try:
         return parse_number(raw, decimal)
     except ValueError:

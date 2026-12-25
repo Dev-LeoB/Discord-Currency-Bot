@@ -1,5 +1,73 @@
 {
   "aliases": {
+    "AED": [
+      "د.إ",
+      "درهم إماراتي"
+    ],
+    "AFN": [],
+    "ALL": [],
+    "AMD": [],
+    "AOA": [],
+    "ARS": [
+      "peso argentino",
+      "pesos argentinos",
+      "ar$",
+      "mango",
+      "mangos"
+    ],
+    "AUD": [
+      "au$",
+      "a$",
+      "aussie dollars"
+    ],
+    "AWG": [],
+    "AZN": [
+      "₼",
+      "manat"
+    ],
+    "BAM": [],
+    "BBD": [],
+    "BDT": [
+      "৳",
+      "টাকা"
+    ],
+    "BHD": [],
+    "BIF": [],
+    "BMD": [],
+    "BND": [],
+    "BOB": [
+      "boliviano",
+      "bolivianos"
+    ],
+    "BRL": [
+      "r$",
+      "real brasileño",
+      "reales brasileños",
+      "reais",
+      "real",
+      "reales",
+      "conto",
+      "contos",
+      "pila",
+      "pilas",
+      "Brazilian reais"
+    ],
+    "BSD": [],
+    "BTN": [],
+    "BWP": [],
+    "BYN": [],
+    "BZD": [],
+    "CAD": [
+      "ca$",
+      "dólar canadiense",
+      "dólares canadienses"
+    ],
+    "CDF": [],
+    "CHF": [
+      "francs suisses",
+      "schweizer franken",
+      "swiss francs"
+    ],
     "CLP": [
       "cpl",
       "morlaco",
@@ -9,6 +77,332 @@
       "peso chileno",
       "cl$"
     ],
+    "CNY": [
+      "元",
+      "人民币",
+      "人民幣",
+      "块钱",
+      "块",
+      "圓",
+      "yuan",
+      "yuans",
+      "yuanes",
+      "renminbi",
+      "rmb",
+      "cn¥",
+      "块钱人民币",
+      "块人民币",
+      "人民元"
+    ],
+    "COP": [
+      "peso colombiano",
+      "pesos colombianos",
+      "cop$"
+    ],
+    "CRC": [
+      "₡",
+      "colón costarricense",
+      "colones costarricenses",
+      "colones"
+    ],
+    "CUP": [],
+    "CVE": [],
+    "CZK": [
+      "Kč",
+      "korun"
+    ],
+    "DJF": [],
+    "DKK": [],
+    "DOP": [
+      "dpo",
+      "chele",
+      "cheles",
+      "cuarto",
+      "cuartos",
+      "pesos dominicanos",
+      "peso dominicano",
+      "rd$"
+    ],
+    "DZD": [],
+    "EGP": [
+      "جنيه مصري",
+      "جنيهات مصرية"
+    ],
+    "ERN": [],
+    "ETB": [],
+    "EUR": [
+      "€",
+      "euro",
+      "euros",
+      "欧元",
+      "歐元",
+      "ユーロ",
+      "유로",
+      "евро",
+      "يورو",
+      "ευρώ",
+      "avro",
+      "euronen",
+      "유로화"
+    ],
+    "FJD": [],
+    "FKP": [],
+    "GBP": [
+      "£",
+      "libra esterlina",
+      "libras esterlinas",
+      "quid",
+      "british pounds",
+      "sterling",
+      "pounds sterling",
+      "英镑",
+      "ポンド",
+      "sterling pounds",
+      "英ポンド",
+      "GBP£"
+    ],
+    "GEL": [
+      "₾",
+      "ლარი"
+    ],
+    "GHS": [
+      "₵",
+      "cedis"
+    ],
+    "GIP": [],
+    "GMD": [],
+    "GNF": [],
+    "GTQ": [
+      "quetzales",
+      "quetzal",
+      "vara",
+      "varas",
+      "len"
+    ],
+    "GYD": [],
+    "HKD": [
+      "hk$",
+      "港元",
+      "港币",
+      "港幣"
+    ],
+    "HNL": [
+      "lempira",
+      "lempiras"
+    ],
+    "HTG": [],
+    "HUF": [
+      "forint",
+      "forintot"
+    ],
+    "IDR": [
+      "rp",
+      "rupiah"
+    ],
+    "ILS": [
+      "₪",
+      "שקל",
+      "שקלים"
+    ],
+    "INR": [
+      "₹",
+      "rupee",
+      "rupees",
+      "रुपये",
+      "रुपया",
+      "रुपए",
+      "रुपयों",
+      "रु.",
+      "টাকা ভারতীয়",
+      "ரூபாய்"
+    ],
+    "IQD": [],
+    "IRR": [],
+    "ISK": [
+      "krónur"
+    ],
+    "JMD": [],
+    "JOD": [],
+    "JPY": [
+      "jyp",
+      "yen",
+      "¥",
+      "￥",
+      "yenes",
+      "円",
+      "日本円",
+      "日元",
+      "日圓",
+      "иен",
+      "엔",
+      "yens",
+      "iene",
+      "ienes",
+      "ين ياباني",
+      "イェン",
+      "يِن"
+    ],
+    "KES": [],
+    "KGS": [],
+    "KHR": [],
+    "KMF": [],
+    "KPW": [],
+    "KRW": [
+      "₩",
+      "원",
+      "원화",
+      "won",
+      "wons",
+      "韓国ウォン"
+    ],
+    "KWD": [],
+    "KYD": [],
+    "KZT": [
+      "₸",
+      "теңге",
+      "тенге"
+    ],
+    "LAK": [],
+    "LBP": [],
+    "LKR": [
+      "රු"
+    ],
+    "LRD": [],
+    "LSL": [],
+    "LYD": [],
+    "MAD": [],
+    "MDL": [],
+    "MGA": [],
+    "MKD": [],
+    "MMK": [],
+    "MNT": [],
+    "MOP": [],
+    "MRU": [],
+    "MUR": [],
+    "MVR": [],
+    "MWK": [],
+    "MXN": [
+      "varo",
+      "varos",
+      "lana",
+      "bola",
+      "bolas",
+      "peso mexicano",
+      "pesos mexicanos",
+      "mx$",
+      "m.n."
+    ],
+    "MYR": [
+      "rm",
+      "ringgit"
+    ],
+    "MZN": [],
+    "NAD": [],
+    "NGN": [
+      "₦",
+      "naira"
+    ],
+    "NIO": [
+      "c$ nica",
+      "córdoba",
+      "córdobas"
+    ],
+    "NOK": [],
+    "NPR": [],
+    "NZD": [
+      "nz$"
+    ],
+    "OMR": [],
+    "PAB": [],
+    "PEN": [
+      "soles",
+      "S/",
+      "sol",
+      "lucrecia",
+      "lucrecias"
+    ],
+    "PGK": [],
+    "PHP": [
+      "₱",
+      "pesos filipinos"
+    ],
+    "PKR": [],
+    "PLN": [
+      "zł",
+      "złoty",
+      "złote",
+      "złotych"
+    ],
+    "PYG": [
+      "₲",
+      "guaraní",
+      "guaraníes"
+    ],
+    "QAR": [],
+    "RON": [
+      "lei românești"
+    ],
+    "RSD": [],
+    "RUB": [
+      "₽",
+      "руб",
+      "рублей",
+      "рубль",
+      "рубля",
+      "рубли"
+    ],
+    "RWF": [],
+    "SAR": [
+      "ريال سعودي",
+      "ريالات سعودية"
+    ],
+    "SBD": [],
+    "SCR": [],
+    "SDG": [],
+    "SEK": [],
+    "SGD": [
+      "sg$",
+      "s$"
+    ],
+    "SHP": [],
+    "SLE": [],
+    "SOS": [],
+    "SRD": [],
+    "SSP": [],
+    "STN": [],
+    "SYP": [],
+    "SZL": [],
+    "THB": [
+      "฿",
+      "บาท",
+      "baht"
+    ],
+    "TJS": [],
+    "TMT": [],
+    "TND": [],
+    "TOP": [],
+    "TRY": [
+      "₺",
+      "türk lirası",
+      "lira",
+      "liraya",
+      "tl"
+    ],
+    "TTD": [],
+    "TWD": [
+      "NT$",
+      "新台幣",
+      "新臺幣"
+    ],
+    "TZS": [],
+    "UAH": [
+      "₴",
+      "грн",
+      "гривень",
+      "гривні",
+      "гривня"
+    ],
+    "UGX": [],
     "USD": [
       "uds",
       "dólar",
@@ -34,120 +428,64 @@
       "dólares estadounidenses",
       "dollers",
       "dlls",
-      "dll"
-    ],
-    "DOP": [
-      "dpo",
-      "chele",
-      "cheles",
-      "cuarto",
-      "cuartos",
-      "pesos dominicanos",
-      "peso dominicano",
-      "rd$"
-    ],
-    "MXN": [
-      "varo",
-      "varos",
-      "lana",
-      "bola",
-      "bolas",
-      "peso mexicano",
-      "pesos mexicanos",
-      "mx$",
-      "m.n."
-    ],
-    "PEN": [
-      "soles",
-      "S/",
-      "sol",
-      "lucrecia",
-      "lucrecias"
-    ],
-    "GTQ": [
-      "quetzales",
-      "quetzal",
-      "vara",
-      "varas",
-      "len"
-    ],
-    "JPY": [
-      "jyp",
-      "yen",
-      "¥",
-      "￥",
-      "yenes"
-    ],
-    "ARS": [
-      "peso argentino",
-      "pesos argentinos",
-      "ar$",
-      "mango",
-      "mangos"
-    ],
-    "COP": [
-      "peso colombiano",
-      "pesos colombianos",
-      "cop$"
-    ],
-    "BRL": [
-      "r$",
-      "real brasileño",
-      "reales brasileños",
-      "reais",
-      "real",
-      "reales"
-    ],
-    "EUR": [
-      "€",
-      "euro",
-      "euros"
-    ],
-    "GBP": [
-      "£",
-      "libra esterlina",
-      "libras esterlinas",
-      "quid"
-    ],
-    "CAD": [
-      "ca$",
-      "dólar canadiense",
-      "dólares canadienses"
+      "dll",
+      "US＄",
+      "米ドル",
+      "美元",
+      "美金",
+      "دولار",
+      "دولارات",
+      "доллар",
+      "доллара",
+      "долларов",
+      "баксов",
+      "бакса",
+      "달러",
+      "dólares dos EUA",
+      "US-Dollar",
+      "dollari",
+      "dollari americani",
+      "đô la Mỹ",
+      "ドル",
+      "美刀",
+      "دولار أمريكي",
+      "دولارات أمريكية",
+      "đô la",
+      "đô",
+      "ডলার",
+      "डॉलर",
+      "долл."
     ],
     "UYU": [
       "peso uruguayo",
       "pesos uruguayos",
       "$u"
     ],
-    "CRC": [
-      "₡",
-      "colón costarricense",
-      "colones costarricenses",
-      "colones"
-    ],
-    "BOB": [
-      "boliviano",
-      "bolivianos"
-    ],
-    "PYG": [
-      "₲",
-      "guaraní",
-      "guaraníes"
-    ],
-    "HNL": [
-      "lempira",
-      "lempiras"
-    ],
-    "NIO": [
-      "c$ nica",
-      "córdoba",
-      "córdobas"
-    ],
+    "UZS": [],
     "VES": [
       "bolívar",
       "bolívares",
       "bs."
-    ]
+    ],
+    "VND": [
+      "₫",
+      "đồng",
+      "vnd đồng"
+    ],
+    "VUV": [],
+    "WST": [],
+    "XAF": [],
+    "XCD": [],
+    "XCG": [],
+    "XOF": [],
+    "XPF": [],
+    "YER": [],
+    "ZAR": [
+      "rand",
+      "rands"
+    ],
+    "ZMW": [],
+    "ZWG": []
   },
   "ambiguous": [
     "$",
@@ -164,7 +502,27 @@
     "mil": 1000,
     "millón": 1000000,
     "millon": 1000000,
-    "millones": 1000000
+    "millones": 1000000,
+    "万": 10000,
+    "萬": 10000,
+    "億": 100000000,
+    "亿": 100000000,
+    "千": 1000,
+    "만": 10000,
+    "억": 100000000,
+    "천": 1000,
+    "lakh": 100000,
+    "crore": 10000000,
+    "тыс": 1000,
+    "млн": 1000000,
+    "mille": 1000,
+    "million": 1000000,
+    "millions": 1000000,
+    "milhão": 1000000,
+    "milhões": 1000000,
+    "juta": 1000000,
+    "ribu": 1000,
+    "triệu": 1000000
   },
   "verbs": [
     "me costó",
@@ -240,12 +598,124 @@
     "gastamos",
     "spend",
     "spent",
-    "faltan"
+    "faltan",
+    "coûte",
+    "coûtent",
+    "coûté",
+    "prix",
+    "payé",
+    "dépensé",
+    "kostet",
+    "kosten",
+    "gekostet",
+    "bezahlt",
+    "preis",
+    "custa",
+    "custou",
+    "custam",
+    "preço",
+    "paguei",
+    "gastei",
+    "costa",
+    "costano",
+    "costato",
+    "pagato",
+    "prezzo",
+    "prijs",
+    "kostte",
+    "betaald",
+    "kostar",
+    "kostade",
+    "koster",
+    "prisen",
+    "maksoi",
+    "maksaa",
+    "hinta",
+    "cena",
+    "kosztuje",
+    "zapłaciłem",
+    "stojí",
+    "fiyat",
+    "fiyatı",
+    "ödedim",
+    "стоит",
+    "стоят",
+    "цена",
+    "заплатил",
+    "заплатила",
+    "коштує",
+    "ціна",
+    "τιμή",
+    "κοστίζει",
+    "precio de",
+    "سعر",
+    "سعره",
+    "تكلفة",
+    "يكلف",
+    "دفعت",
+    "מחיר",
+    "עולה",
+    "قیمت",
+    "कीमत",
+    "दाम",
+    "की क़ीमत",
+    "দাম",
+    "ราคา",
+    "giá",
+    "giá tiền",
+    "harganya",
+    "harga",
+    "bayar",
+    "presyo",
+    "価格",
+    "値段",
+    "代金",
+    "售价",
+    "价格",
+    "售價",
+    "價格",
+    "花了",
+    "가격",
+    "금액",
+    "비용",
+    "preț",
+    "costă",
+    "cijena",
+    "цена на",
+    "bei yake"
   ],
   "zero_decimals": [
+    "AFN",
+    "ALL",
+    "BIF",
     "CLP",
+    "COP",
+    "DJF",
+    "GNF",
+    "HUF",
+    "IDR",
+    "IQD",
+    "IRR",
+    "ISK",
     "JPY",
-    "PYG"
+    "KMF",
+    "KPW",
+    "KRW",
+    "LAK",
+    "LBP",
+    "MGA",
+    "MMK",
+    "PYG",
+    "RWF",
+    "SOS",
+    "SYP",
+    "UGX",
+    "VND",
+    "VUV",
+    "XAF",
+    "XOF",
+    "XPF",
+    "YER"
   ],
   "default_target": "USD",
   "standalone_multipliers": [],
@@ -336,5 +806,62 @@
       "palo": 1000000,
       "palos": 1000000
     }
-  }
+  },
+  "precision": {
+    "BHD": 3,
+    "JOD": 3,
+    "KWD": 3,
+    "LYD": 3,
+    "OMR": 3,
+    "TND": 3
+  },
+  "case_sensitive_codes": [
+    "ALL",
+    "TRY",
+    "MAD",
+    "BOB",
+    "BAM",
+    "TOP",
+    "SOS",
+    "GEL",
+    "CUP",
+    "RON"
+  ],
+  "compact_markers": [
+    "บาท",
+    "ドル",
+    "ユーロ",
+    "人民元",
+    "人民币",
+    "人民幣",
+    "元",
+    "円",
+    "圓",
+    "块",
+    "块钱",
+    "日元",
+    "日圓",
+    "日本円",
+    "欧元",
+    "歐元",
+    "米ドル",
+    "美元",
+    "美刀",
+    "美金",
+    "英ポンド",
+    "달러",
+    "엔",
+    "원",
+    "유로화"
+  ],
+  "payment_phrases": [
+    "in cash",
+    "in total",
+    "in full",
+    "in advance",
+    "in taxes",
+    "in fees",
+    "in installments",
+    "in instalments"
+  ]
 }
